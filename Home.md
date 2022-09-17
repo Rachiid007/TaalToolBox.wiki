@@ -24,7 +24,7 @@ Nom | Pseudo Github | US décrite | US implémentée
 ## Application Web
 
 * Backend : 
-* Frontend : 
+* Frontend : Vue Typescript
 * ... 
 
 ### Application mobile
