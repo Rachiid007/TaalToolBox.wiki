@@ -14,7 +14,7 @@ Nom | Pseudo Github | US décrite | US implémentée
 
 ## Description du projet
 
-[Résumé du projet : Besoin, client, cible.  Version courte, 2-3 lignes]
+Développement d’une application où l’élève pourra créer un avatar personnalisé et le déplacer sur une carte interactive de Bruxelles. Cet avatar sera appelé pour des entretiens d’embauche où il aura l’occasion de décrocher des contrats lui donnant accès à de nouvelles activités en ville (maintenance d’un ascenseur, panne dans une armoire électrique à la STIB…). L’élève alternera donc entre situations professionnelles connexes (appels, entretiens, prise de rendez-vous…), situations professionnelles simples lui permettant de réaliser du drill sur un vocabulaire spécialisé (préparation de sa mallette avec ses outils…) et de situations professionnelles immersives (panne d’ascenseur…). L’accès aux différentes activités se débloquera au fur et à mesure de la complétion des activités par l’élève. Toutes ces activités seront enregistrées pour permettre le suivi automatisé par un coach numérique qui enverra des notifications en fonction des résultats et de l’assiduité de l’élève. L’accent sera mis sur l’efficacité à communiquer dans un cadre professionnel et non sur la grammaire.
 
 [Description projet langues (EPHEC).pdf](https://github.com/Rachiid007/projet-integration/files/9591193/Description.projet.langues.EPHEC.pdf)
 
