@@ -40,7 +40,7 @@ Nom | Pseudo Github | US décrite | US implémentée
 
 ## Liens vers les outils
 
-* [Gestionnaire de tâches](https://url_to_fill)
+* [Gestionnaire de tâches](https://trello.com/b/zYjYzRKq/projet-web-et-mobile-langues)
 * [Gestionnaire de temps](https://url_to_fill)
 * [Vidéo de présentation du projet final](https://url_to_fill)
 * ... 
