@@ -29,7 +29,7 @@ Nom | Pseudo Github | US décrite | US implémentée
 
 ### Application mobile
 
-* Backend : 
+* Backend : Firebase
 * Frontend : Flutter
  
 ## Site du projet
