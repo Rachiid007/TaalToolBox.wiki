@@ -18,10 +18,23 @@ Développement d’une application où l’élève pourra créer un avatar perso
 
 [Description projet langues (EPHEC).pdf](https://github.com/Rachiid007/projet-integration/files/9591193/Description.projet.langues.EPHEC.pdf)
 
+## Equipe
+
+### Equipe Web
+
+* Michael
+* Patson
+
+### Equipe Mobile
+
+* Rachid
+* Aymar
+
+
 
 ## Technologies choisies
 
-## Application Web
+### Application Web
 
 * Backend : Node JS Express nestJS
 * Frontend : Vue 3 Typescript
