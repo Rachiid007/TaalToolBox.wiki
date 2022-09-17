@@ -10,7 +10,6 @@ Nom | Pseudo Github | US décrite | US implémentée
 [AROUS Ikram] | [pseudo] | [Lien US] | [Lien US] 
 [LOMBEART Louis] | [pseudo] | [Lien US] | [Lien US] 
 [DECEUNINCK Thomas] | [pseudo] | [Lien US] | [Lien US] 
-[AROUS Ikram] | [pseudo] | [Lien US] | [Lien US] 
 [POURBAIX Michaël] | [Pourbaix] | [Lien US] | [Lien US] 
 
 ## Description du projet
