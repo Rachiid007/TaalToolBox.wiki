@@ -4,11 +4,14 @@
 
 Nom | Pseudo Github | US décrite | US implémentée 
 --- | ------------- | ---------- | -------------- 
-[nom étud 1] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 2] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 3] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 4] | [pseudo] | [Lien US] | [Lien US] 
-
+[HAKIZIMANA Aymar Davy] | [pseudo] | [Lien US] | [Lien US] 
+[BELLAALI Rachid] | [pseudo] | [Lien US] | [Lien US] 
+[TIAKO NGOUADJE Cardin Patson] | [pseudo] | [Lien US] | [Lien US] 
+[AROUS Ikram] | [pseudo] | [Lien US] | [Lien US] 
+[LOMBEART Louis] | [pseudo] | [Lien US] | [Lien US] 
+[DECEUNINCK Thomas] | [pseudo] | [Lien US] | [Lien US] 
+[AROUS Ikram] | [pseudo] | [Lien US] | [Lien US] 
+[POURBAIX Michaël] | [Pourbaix] | [Lien US] | [Lien US] 
 
 ## Description du projet
 
