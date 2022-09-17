@@ -14,12 +14,22 @@ Nom | Pseudo Github | US décrite | US implémentée
 
 [Résumé du projet : Besoin, client, cible.  Version courte, 2-3 lignes]
 
+[Description projet langues (EPHEC).pdf](https://github.com/Rachiid007/projet-integration/files/9591193/Description.projet.langues.EPHEC.pdf)
+
+
 ## Technologies choisies
+
+## Application Web
 
 * Backend : 
 * Frontend : 
 * ... 
 
+### Application mobile
+
+* Backend : 
+* Frontend :
+ 
 ## Site du projet
 
 [Accès au site du projet](https://url_to_fill)
