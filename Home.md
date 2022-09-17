@@ -23,8 +23,8 @@ Nom | Pseudo Github | US décrite | US implémentée
 
 ## Application Web
 
-* Backend : Node JS Express
-* Frontend : Vue Typescript
+* Backend : Node JS Express nestJS
+* Frontend : Vue 3 Typescript
 * Base de données : Mongo DB
 
 ### Application mobile
