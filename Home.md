@@ -52,6 +52,12 @@ Nom | Pseudo Github | US décrite | US implémentée
 
 # Outils utilisés
 
+* Trello + Github Project : Gestionnaire de tâche
+* Clockify : Gestionnaire de temps
+* Github : Gestionnaire de code source
+* Discord : Outil de communication
+
+ 
 ## Git 
 
 [Explication de la manière dont vous utilisez l'outil Git : Workflow, clients utilisés, bilan, ...]
