@@ -41,7 +41,7 @@ Nom | Pseudo Github | US décrite | US implémentée
 ## Liens vers les outils
 
 * [Gestionnaire de tâches](https://trello.com/b/zYjYzRKq/projet-web-et-mobile-langues)
-* [Gestionnaire de temps](https://url_to_fill)
+* [Gestionnaire de temps](https://app.clockify.me/reports/detailed?start=2022-09-12T00:00:00.000Z&end=2022-09-18T23:59:59.999Z)
 * [Vidéo de présentation du projet final](https://url_to_fill)
 * ... 
 
