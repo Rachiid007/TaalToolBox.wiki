@@ -23,9 +23,9 @@ Nom | Pseudo Github | US décrite | US implémentée
 
 ## Application Web
 
-* Backend : 
+* Backend : Node JS Express
 * Frontend : Vue Typescript
-* ... 
+* Base de données : Mongo DB
 
 ### Application mobile
 
