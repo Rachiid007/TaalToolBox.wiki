@@ -1,4 +1,4 @@
-# Dev Web - Groupe [XX] - Projet [nom_projet]
+# Projet Intégration - Language
 
 ## Membres du groupe
 
@@ -6,7 +6,7 @@ Nom | Pseudo Github | US décrite | US implémentée
 --- | ------------- | ---------- | -------------- 
 [HAKIZIMANA Aymar Davy] | [pseudo] | [Lien US] | [Lien US] 
 [BELLAALI Rachid] | [pseudo] | [Lien US] | [Lien US] 
-[TIAKO NGOUADJE Cardin Patson] | [pseudo] | [Lien US] | [Lien US] 
+[TIAKO NGOUADJE Cardin Patson] | [CardinPatson] | [Lien US] | [Lien US] 
 [AROUS Ikram] | [pseudo] | [Lien US] | [Lien US] 
 [LOMBEART Louis] | [pseudo] | [Lien US] | [Lien US] 
 [DECEUNINCK Thomas] | [pseudo] | [Lien US] | [Lien US] 
