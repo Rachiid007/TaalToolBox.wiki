@@ -7,7 +7,7 @@ Nom | Pseudo Github | US décrite | US implémentée
 [HAKIZIMANA Aymar Davy] | [pseudo] | [Lien US] | [Lien US] 
 [BELLAALI Rachid] | [pseudo] | [Lien US] | [Lien US] 
 [TIAKO NGOUADJE Cardin Patson] | [CardinPatson] | [Lien US] | [Lien US] 
-[AROUS Ikram] | [pseudo] | [Lien US] | [Lien US] 
+[A. Ikram] | [HE201916] | [Lien US] | [Lien US] 
 [LOMBEART Louis] | [pseudo] | [Lien US] | [Lien US] 
 [DECEUNINCK Thomas] | [pseudo] | [Lien US] | [Lien US] 
 [POURBAIX Michaël] | [Pourbaix] | [Lien US] | [Lien US] 
@@ -24,6 +24,7 @@ Développement d’une application où l’élève pourra créer un avatar perso
 
 * Michael
 * Patson
+* Ikram
 
 ### Equipe Mobile
 
