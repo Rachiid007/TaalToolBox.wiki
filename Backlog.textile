@@ -1,0 +1,37 @@
+# Liste des utilisateurs
+
+* Administrateur : 
+-	Gérer les utilisateurs (inscription, gestion des rôles, modification des informations entrées…) ;
+-	Bloquer l’accès à l’application durant des périodes spécifiques ;
+-	Inscrire des utilisateurs dans des classes en tant qu’élève ou enseignant.
+
+* Créateur : 
+-	Créer de nouvelles activités sur la carte
+
+* Enseignant : 
+-	Inscrire et désinscrire des élèves dans une classe ;
+-	S’inscrire dans une ou plusieurs classes ;
+-	Consulter l’avancement dans les activités et les profils (accomplissement, avatar, liste de vocabulaire…) des élèves des classes dans lesquels il est inscrit pour chaque élève individuellement ;
+-	Consulter des statistiques sur l’avancée des élèves et la possibilité de filtrer ces statistiques (en particulier, la liste de vocabulaire ;
+-	Communiquer par mail avec un élève ;
+-	Communiquer par mail avec un groupe d’élèves sélectionné manuellement ;
+-	Communiquer par mail avec un groupe d’élèves sélectionnés selon une séries de filtres (avancement dans les activités, dates de connexion, profils, classe entière…) ;
+-	Filtrer ses classes par année.
+
+* Élève  :
+-	Réaliser les activités proposées sur la carte ;
+-	Consulter son profil avec ses accomplissements et avancées ainsi que sa liste de vocabulaire ;
+-	Adapter certains éléments de son profil ;
+-	Consulter le profil des camarades de sa classe.
+
+
+# User Stories
+
+[A TRIER PAR PRIORITE]
+
+[Pour les US persos : Indiquer le nom de l'étudiant responsable]
+
+1. [En tant que [utilisateur], je souhaite [action] afin de [objectif / valeur obtenue]](https://github.com/EphecLLN/Dev-Web-2022/wiki/US-X-:-En-tant-que-%5B...%5D-je-souhaite-%5B...%5D-afin-de-%5B...%5D--(Template)) 
+2. En tant que [utilisateur], je souhaite [action] afin de [objectif / valeur obtenue] 
+3. En tant que [utilisateur], je souhaite [action] afin de [objectif / valeur obtenue] 
+4. ... 
