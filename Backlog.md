@@ -25,7 +25,9 @@
 -	Consulter le profil des camarades de sa classe.
 
 
-# User Stories
+# User Stories:
+
+Voir dans le [GitHubProject](https://github.com/users/Rachiid007/projects/3/views/1)
 
 1.  En tant qu'élève, je souhaite avoir accès au jeu de flashcard à partir d'une application sur mon téléphone.
 2.  En tant qu'élève, je souhaite pouvoir choisir le nombre de carte à jouer.
