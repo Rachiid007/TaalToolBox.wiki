@@ -66,8 +66,8 @@ Développement d’une application où l’élève pourra créer un avatar perso
 
 # Outils utilisés
 
-* [Trello](https://trello.com/b/zYjYzRKq/projet-web-et-mobile-langues) + [Github Project]() : Gestionnaire de tâche
-* [Clockify]() : Gestionnaire de temps
+* [Trello](https://trello.com/b/zYjYzRKq/projet-web-et-mobile-langues) + [Github Project](https://github.com/users/Rachiid007/projects/3) : Gestionnaire de tâche
+* [Clockify](https://app.clockify.me/tracker) : Gestionnaire de temps
 * [Github]() : Gestionnaire de code source
 * [Discord]() : Outil de communication
 
