@@ -2,7 +2,7 @@
 
 ## Membres du groupe
 
-- [AROUS Ikram](https://github.com/HE201916)
+- [A. Ikram](https://github.com/HE201916)
 - [BELLAALI Abderrachid](https://github.com/Rachiid007)
 - [HAKIZIMANA Aymar Davy](https://github.com/HaAymar)
 - [KOUETCHEU KAKMENI Brice Ronald](https://github.com/bricekouetcheu)
