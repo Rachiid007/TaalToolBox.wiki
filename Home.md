@@ -9,7 +9,7 @@ Nom | Pseudo Github | US décrite | US implémentée
 [TIAKO NGOUADJE Cardin Patson] | [CardinPatson] | [Lien US] | [Lien US] 
 [A. Ikram] | [HE201916] | [Lien US] | [Lien US] 
 [LOMBEART Louis] | [pseudo] | [Lien US] | [Lien US] 
-[DECEUNINCK Thomas] | [pseudo] | [Lien US] | [Lien US] 
+[KOUETCHEU KAKMENI Brice Ronald] | [pseudo] | [Lien US] | [Lien US] 
 [POURBAIX Michaël] | [Pourbaix] | [Lien US] | [Lien US] 
 
 ## Description du projet
