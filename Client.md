@@ -24,7 +24,9 @@
  6. Si l'élève répond qu'il a trouvé, la carte sort du deck.
  7. Le jeu continu jusqu'à ce que toutes les cartes soit trouvées.
  8. La priorité des choix des cartes à venir sera donnée aux cartes non trouvées.
+
  Fonctionnalités avancées à ajouter dans les prochaines phases du projet:
+
  9. Possibilité de choisir les cartes par thème.
  10. Possibilité d'ajouter des images aux cartes.
  11. Possibilité d'écouter l'enregistrement audio des cartes.
