@@ -1,4 +1,4 @@
-# Sprint Planning Meeting - A. Ikram
+# Sprint Planning Meeting - Ikram
 ## US choisies 
 
  1. En tant qu'élève, je souhaite avoir accès au jeu de flashcard à partir d'une application sur mon téléphone.
