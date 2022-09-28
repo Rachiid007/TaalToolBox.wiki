@@ -5,31 +5,6 @@ Hugo Delannoy, Maître-Assistant à l’EPHEC (ISAT), coordinateur du projet-pil
 
 ## B. Description des utilisateurs cibles
 
-Administrateur :
--	Gérer les utilisateurs (inscription, gestion des rôles, modification des informations entrées…) ;
--	Bloquer l’accès à l’application durant des périodes spécifiques ;
--	Inscrire des utilisateurs dans des classes en tant qu’élève ou enseignant.
-
-Créateur : 
--	Créer de nouvelles activités sur la carte
-
-Enseignant : 
--	Inscrire et désinscrire des élèves dans une classe ;
--	S’inscrire dans une ou plusieurs classes ;
--	Consulter l’avancement dans les activités et les profils (accomplissement, avatar, liste de vocabulaire…) des élèves des classes dans lesquels il est inscrit pour chaque élève individuellement ;
--	Consulter des statistiques sur l’avancée des élèves et la possibilité de filtrer ces statistiques (en particulier, la liste de vocabulaire
--	Communiquer par mail avec un élève ;
--	Communiquer par mail avec un groupe d’élèves sélectionné manuellement ;
--	Communiquer par mail avec un groupe d’élèves sélectionnés selon une séries de filtres (avancement dans les activités, dates de connexion, profils, classe entière…) ;
--	Filtrer ses classes par année.
-
-Élève : 
--	Réaliser les activités proposées sur la carte ;
--	Consulter son profil avec ses accomplissements et avancées ainsi que sa liste de vocabulaire ;
--	Adapter certains éléments de son profil ;
--	Consulter le profil des camarades de sa classe.
-
-
 
 
 
