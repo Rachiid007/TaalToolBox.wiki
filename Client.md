@@ -5,8 +5,7 @@ Hugo Delannoy, Maître-Assistant à l’EPHEC (ISAT), coordinateur du projet-pil
 
 ## B. Description des utilisateurs cibles
 
-
-
+Les élèves de l’enseignement qualifiant afin de renforcer l’apprentissage du français, du néerlandais ou de l’anglais.
 
 ## C. Liste des réunions avec le client
 
