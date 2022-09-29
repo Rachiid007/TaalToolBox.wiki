@@ -6,7 +6,7 @@ Développement d’une application où l’élève pourra créer un avatar perso
 
 [Description projet langues (EPHEC).pdf](https://github.com/Rachiid007/projet-integration/files/9591193/Description.projet.langues.EPHEC.pdf)
 ## Maquettes ou schémas en support
-#### Gestionnaire de Design : [Adobe XD]()
+#### Gestionnaire de Design : [Adobe XD](https://xd.adobe.com/view/04eb1c5d-a93a-4ad7-a052-a642b147aba0-51b8/)
 
 ## B. Objectif / valeur ajoutée du projet pour le client
 
