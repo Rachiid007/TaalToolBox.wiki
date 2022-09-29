@@ -1,7 +1,7 @@
 # Intégration
 
 ## 1 Développement Web
-Notre projet consiste en une application web. nous voulons découvrir de nouvelles Technologies pour nous améliorer. Le but ultime consiste à créer une application native en parallèle.
+Notre projet consiste en une application web et mobile. nous voulons découvrir de nouvelles Technologies pour nous améliorer. Le but ultime consiste à créer une application native en parallèle.
 
 ## 2 Anthropologie et Déontologie & RSE
 Notre projet répond à la l'[objectif n°4 des ODD](https://www.un.org/sustainabledevelopment/fr/education/) : Assurer l’accès de tous à une éducation de qualité, sur un pied d’égalité, et promouvoir les possibilités d’apprentissage tout au long de la vie.
