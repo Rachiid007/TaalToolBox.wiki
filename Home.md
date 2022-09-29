@@ -2,7 +2,7 @@
 
 ## Membres du groupe
 
-- A. Ikram_HE201916
+- A. Ikram HE201916
 - BELLAALI Abderrachid
 - HAKIZIMANA Aymar Davy
 - KOUETCHEU KAKMENI Brice Ronald
