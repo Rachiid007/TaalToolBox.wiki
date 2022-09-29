@@ -119,7 +119,7 @@ Nous avons décidé d'utiliser flutter pour deux raisons.  Premièrement son car
 
 ## Backend
 
-1. Symfony : 
+**1. Symfony : **
 
 puissant framework PHP, il offre une grande flexibilité.
 
@@ -132,7 +132,7 @@ puissant framework PHP, il offre une grande flexibilité.
 * Symfony répond parfaitement pour la création d'un site, utilisation des webservices, API
 à faire comparatif
 
-2.  Django : 
+**2.  Django : **
 
 Django est un framework open-source pour les applications Web backend basé sur Python - l'un des meilleurs langages de développement Web. Ses principaux objectifs sont la simplicité, la flexibilité, la fiabilité et l'évolutivité. Django a son propre système de dénomination pour toutes les fonctions.
 
@@ -149,7 +149,7 @@ Django est un framework open-source pour les applications Web backend basé sur 
 * Un processus n'a pas la capacité de gérer plusieurs requêtes simultanément
 * Pas de convention
 
-3. Node js 
+**3. Node js **
 
 NodeJS est un environnement d'exécution permettant d'utiliser le JavaScript côté serveur.
 NodeJS a connu une croissance rapide au cours des dernières années. Cela est dû à la vaste liste de fonctionnalités qu’il offre :
@@ -166,7 +166,8 @@ NodeJS a connu une croissance rapide au cours des dernières années. Cela est d
 
 - Grace à son modèle non bloquant, il permet plusieurs requêtes en parallèles (asynchrone).
 
-4.  Nest JS
+**4.  Nest JS**
+
 Nest (NestJS) est un cadre permettant de créer des applications côté serveur [Node.js](https://nodejs.org/) efficaces et évolutives . Il utilise JavaScript progressif, est construit avec et prend entièrement en charge [TypeScript](http://www.typescriptlang.org/) (tout en permettant aux développeurs de coder en JavaScript pur) et combine des éléments de POO (programmation orientée objet), FP (programmation fonctionnelle) et FRP (programmation réactive fonctionnelle).
 
 ### JUSTIFICATION DES CHOIX DE TECHNOLOGIES
