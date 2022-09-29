@@ -2,13 +2,13 @@
 
 ## Membres du groupe
 
-- [A. Ikram]_HE201916
-- [BELLAALI Abderrachid](https://github.com/Rachiid007)
-- [HAKIZIMANA Aymar Davy]
-- [KOUETCHEU KAKMENI Brice Ronald]
-- [LOMBAERT Louis]
-- [POURBAIX Michaël]
-- [TIAKO NGOUADJE Cardin Patson]
+- A. Ikram
+- BELLAALI Abderrachid
+- HAKIZIMANA Aymar Davy
+- KOUETCHEU KAKMENI Brice Ronald
+- LOMBAERT Louis
+- POURBAIX Michaël
+- TIAKO NGOUADJE Cardin Patson
 
 ## Idée du projet
 **TaalToolBox App** est une application web et mobile axée sur l'apprentissage des langues.
