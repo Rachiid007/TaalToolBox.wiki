@@ -175,4 +175,56 @@ Nest (NestJS) est un cadre permettant de créer des applications côté serveur 
 Encore une fois notre choix a surtout été motivé par des raisons pédagogiques. Nous avons donc choisi le duo Node JS + Nest js pour notre backend
 
 ## Base de données
-**PostgreSQL** car il est très populaire et très performant.
+
+1. Maria DB
+MariaDB, un nouveau logiciel créé à partir du code source de MySQL est l’un des systèmes de gestion de bases de données relationnelles SQL (Structured Query Language) open-source les plus populaires, conçu par les développeurs originaux de MySQL. Il est conçu pour la rapidité, la fiabilité et la facilité d’utilisation.
+
+Avantages:
+* Mises à jour fréquentes        
+ 
+Inconvénients
+* Certaines fonctionnalités qui ne sont disponibles que dans l’édition MySQL Enterprise sont absentes de MariaDB
+* MariaDB est rétrocompatible, ce qui signifie que sa dernière version est compatible avec les anciennes versions.
+
+2. MySql
+
+Le système MySQL est très similaire à MariaDB, c'est à dire un système de base de données relationnel utilisant le langage SQL afin d'ajouter, modifier et supprimer des données. Il est distribué sous la licence GLP et sous une licence propriétaire.
+
+Avantages:
+
+* Base de données relationnelle 
+* MySQL offre une excellente compatibilité.
+* Multi-plateforme ( Windows, Mac, Linux, etc ...)
+Inconvenients:
+* MySQL n’est pas adapté à la gestion des données de grande taille
+
+3. PostgreSql
+
+PostgreSQL est un système de gestion de data base open-source. L’outil assure une excellente compatibilité avec SQL pour une requête relationnelle, mais aussi avec JSON pour une requête non relationnelle.
+
+Avantages
+* Une communauté active et diversifiée
+* La recherche en texte intégral
+* Le traitement rapide des données
+
+Inconvénients
+* Des méthodes parfois complexes
+* Ce n’est pas le système le plus rapide
+
+4. MongoDB
+MongoDB est un système de base de donnée orienté objet, dynamique, stable, scalable et sans SQL. Les objets sont stockés sous format JSON dans des documents séparés. Au lieu de stocker les données sous format de tables avec des valeurs, on utilise une hierarchie et un système d’objet JSON pour créer un système plus adaptatif.
+
+Avantages:
+* Peut gérer des systèmes de données complexes. 
+* Un système de gestion en JSON 
+* Excellente performances
+
+###  Justification des choix de technologies
+Etant donnée que dans notre application nous possédons plusieurs tables qui sont toutes liées entre elles, nous avons décidé de partir sur un sgbd relationnelle qui ici sera PostgreSql car premièrement il possède une documentation plus fournie que tous les autres, ce qui est un reel avantage dans l'apprentissage de ce dernier, deuxièmement Tout ce qui est lié aux requêtes est meilleur avec PostgreSQL car il dispose d’un planificateur de requêtes sophistiqué et d’un optimiseur de requêtes.
+
+
+
+
+
+
+
