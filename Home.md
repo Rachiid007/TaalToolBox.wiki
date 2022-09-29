@@ -3,7 +3,7 @@
 ## Membres du groupe
 
 - [A. Ikram]_HE201916
-- [BELLAALI Abderrachid]
+- [BELLAALI Abderrachid](https://github.com/Rachiid007)
 - [HAKIZIMANA Aymar Davy]
 - [KOUETCHEU KAKMENI Brice Ronald]
 - [LOMBAERT Louis]
