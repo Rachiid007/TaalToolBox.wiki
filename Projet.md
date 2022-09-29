@@ -14,3 +14,5 @@ Développement d’une application où l’élève pourra créer un avatar perso
 
 En ce qui concerne les contraintes, il faudra tenir compte du RGPD puisque nous utiliserons une base de données.
 
+* Temps: Le projet doit être finalisé pour début janvier. L'application devra donc être fonctionnelle pour cette date, avec un maximum de fonctionnalités que nous arriverons a implémenter. Cela nous laisse donc 4-5 mois pour finir ce projet, ce qui avec les autres cours (et le TFE) nous permet de lui consacrer seulement un ou deux jours par semaine. Pour un projet de cette ampleur, cette tâche s'avère être très complexe. 
+
