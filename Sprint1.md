@@ -28,11 +28,11 @@ Responsable : Abderrachid BELLLALI
 
 29/09 openlab : Trier les US et discution à propos des maquettes
 
--> Présent  : Patson, Ikram, Michaël, Aymar et Rachid
+-> Présent  : Patson, Michaël, Aymar et Rachid
 
 30/09 openlab : Nous avons trié les US, chacun en a chosis une parmi les plus prioritaires.
 
--> Présent  : Patson, Ikram, Michaël, Aymar et Rachid
+-> Présent  : Patson, Michaël, Aymar et Rachid
 
 # Sprint Review
 
