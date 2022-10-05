@@ -30,7 +30,7 @@ Responsable : Abderrachid BELLLALI
 
 -> Présent  : Patson, Michaël, Aymar et Rachid
 
-30/09 openlab : Nous avons trié les US, chacun s'est a chosis une parmi les plus prioritaires.
+30/09 openlab : Nous avons trié les US, chacun en a chosis une parmi les plus prioritaires.
 
 -> Présent  : Patson, Michaël, Aymar et Rachid
 
