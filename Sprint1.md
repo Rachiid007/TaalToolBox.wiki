@@ -19,7 +19,12 @@ Ce premier sprint consiste à implémenter une première activité: Flashcard.
 Les premières parties du Backend seront implémentées ainsi que la conception de la DB et la version initiale de l'application mobile.
 Ce sprint est donc essentiel afin de mettre en place toutes les bases des composants de notre solutions.
 
-## B. Daily Scrum Meeting - Rachid
+## B. Daily Scrum Meeting
+Responsable : Abderrachid BELLLALI
+
+27/09 Réunion Discord : Rédaction des US et choix des technologies
+
+-> Tous le monde est présent
 
 29/09 openlab : Trier les US et discution à propos des maquettes
 
