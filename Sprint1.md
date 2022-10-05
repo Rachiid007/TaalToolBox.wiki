@@ -25,7 +25,7 @@ Ce sprint est donc essentiel afin de mettre en place toutes les bases des compos
 
 -> Présent  : Patson, Michaël, Aymar et Rachid
 
-30/09 openlab : Nous avons trier les US, chosis de nous répartir nous de nous répartir ceux les plus importantes.
+30/09 openlab : Nous avons trié les US, chosis de nous répartir le travail parmi les plus prioritaires.
 
 -> Présent  : Patson, Michaël, Aymar et Rachid
 
