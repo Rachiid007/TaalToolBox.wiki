@@ -22,9 +22,11 @@ Ce sprint est donc essentiel afin de mettre en place toutes les bases des compos
 ## B. Daily Scrum Meeting - Rachid
 
 29/09 openlab : Trier les US et discution à propos des maquettes
+
 -> Présent  : Patson, Michaël, Aymar et Rachid
 
 30/09 openlab : Nous avons trier les US, chosis de nous répartir nous de nous répartir ceux les plus importantes.
+
 -> Présent  : Patson, Michaël, Aymar et Rachid
 
 # Sprint Review
