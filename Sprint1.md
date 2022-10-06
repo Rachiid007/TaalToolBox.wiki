@@ -34,6 +34,11 @@ Responsable : Abderrachid BELLLALI
 
 -> Présent  : Patson, Michaël, Aymar et Rachid
 
+
+réunion DB Ikram et Brice:
+samedi 1er octobre de 9h30 à 10h30, modèle relationnel  
+mercredi 5 octobre de 20h00 à 21h00, finalisation DB
+
 # Sprint Review
 
 # Sprint Retrospective
