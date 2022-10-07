@@ -28,11 +28,7 @@ Responsable : Abderrachid BELLLALI
 
 29/09 openlab : Trier les US et discution à propos des maquettes
 
--> Présent  : Patson, Michaël, Aymar et Rachid
-
 30/09 openlab : Nous avons trié les US, chacun en a chosis une parmi les plus prioritaires.
-
--> Présent  : Patson, Michaël, Aymar et Rachid
 
 
 réunion DB Ikram et Brice:
