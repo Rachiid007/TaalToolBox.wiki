@@ -1,4 +1,5 @@
 # Sprint Planning Meeting - Ikram
+
 ## US choisies 
 
  1. En tant qu'élève, je souhaite avoir accès au jeu de flashcard à partir d'une application sur mon téléphone.
@@ -19,8 +20,7 @@ Ce premier sprint consiste à implémenter une première activité: Flashcard.
 Les premières parties du Backend seront implémentées ainsi que la conception de la DB et la version initiale de l'application mobile.
 Ce sprint est donc essentiel afin de mettre en place toutes les bases des composants de notre solutions.
 
-## B. Daily Scrum Meeting
-Responsable : Abderrachid BELLLALI
+## B. Daily Scrum Meeting - Abderrachid BELLLALI
 
 27/09 Réunion Discord : Rédaction des US et choix des technologies
 
@@ -35,6 +35,27 @@ réunion DB Ikram et Brice:
 samedi 1er octobre de 9h30 à 10h30, modèle relationnel  
 mercredi 5 octobre de 20h00 à 21h00, finalisation DB
 
-# Sprint Review
+# Sprint Review - Pourbaix Michaël
 
-# Sprint Retrospective
+
+## Points à améliorer:
+
+- 7 présents 
+- Pourraient présenter plus lentement pour permettre de bien comprendre et mettre en valeur le travail réalisé.
+- Montre carte  de la vile avec des points écoles (pas encore de texte ou de pointeur de clic, mais cliquable et amène vers jeu.
+- Montre le jeu Pour l'instant  harcodé, 
+- Design soigné et joli
+- Respecte les désidératas du client (mode court/moyen/long, etc...)
+- Page "ajouter activités" via fichier xls (fonctionne ?)
+- Montre le fichier excel, qui peut être chargé (déjà à l'écran) et utilise API derrière
+ 
+## Points à réfléchir:
+
+- On voit des images sur les cartes, comment en uploader et faire le lien avec les mots ? (des solutions peuvent facilement être trouvés)
+- A voir à quel moment proposer un formulaire pour créer un jeu
+
+# Sprint Retrospective - Hakizimana Aymar Davy 
+
+
+
+
