@@ -54,7 +54,7 @@ mercredi 5 octobre de 20h00 à 21h00, finalisation DB
 - On voit des images sur les cartes, comment en uploader et faire le lien avec les mots ? (des solutions peuvent facilement être trouvés)
 - A voir à quel moment proposer un formulaire pour créer un jeu
 
-# Sprint Retrospective - Hakizimana Aymar Davy 
+## Sprint Retrospective - Hakizimana Aymar Davy 
 
 
 
