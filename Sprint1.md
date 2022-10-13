@@ -55,7 +55,13 @@ mercredi 5 octobre de 20h00 à 21h00, finalisation DB
 - A voir à quel moment proposer un formulaire pour créer un jeu
 
 ## Sprint Retrospective - Hakizimana Aymar Davy 
-
-
-
+### Ce qui a bien été 
+Pour le début, la repartition des taches etait bien organisé, chacun savait pour sa part ce qu'il devait faire et pour le moment,
+tout le monde prend bien son rythme.
+### ce qu'il faudra améliorer 
+Il faudra améliorer les points de la page "home" pour que l'utilisateur peut voir les informations de la carte pour chaque points
+### ce qui n'a pas été
+Pour le moment tout est claire.
+### Ce qu'il faudra se concentrer pour le suivant Sprint
+ 
 
