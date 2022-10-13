@@ -62,6 +62,6 @@ tout le monde prend bien son rythme.
 Il faudra améliorer les points de la page "home" pour que l'utilisateur peut voir les informations de la carte pour chaque points
 ### 3. Ce qui n'a pas été
 Pour le moment tout est claire.
-### Ce qu'il faudra se concentrer pour le suivant Sprint
+### 4. Ce qu'il faudra se concentrer pour le suivant Sprint
  
 
