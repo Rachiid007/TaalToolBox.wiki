@@ -1,4 +1,14 @@
 # Sprint 2 
 
-## US chosies:
+## Sprint planning meeting (Louis):
 
+### US choisies
+
+
+## Daily scrum meeting (Ikram):
+
+
+## Sprint Review (Rachid):
+
+
+## Sprint Retrospective (Michaël):
