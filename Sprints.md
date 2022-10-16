@@ -32,3 +32,15 @@ D. Sprint Retrospective (+responsable) :
 - de l'efficacité de l'équipe ? Des relations dans l'équipe ?
 - de vos méthodes de tavail ? Des outils que vous utilisez ?
 - de ce que vous pouriez faire pour améliorer votre productivité ?
+
+Liste des responsables par sprint:
+
+|N° Sprint|Sprint Planning Meeting| Daily scrum meeting | Sprint Review |  Sprint Retrospective |
+|:------:|:------:|:------:|:------:|:------:|
+| 1 | Ikram | Rachid | Michaël | Aymar | 
+| 2 | Louis | Ikram | Rachid | Michaël |
+| 3 | Brice | Louis| Ikram| Rachid |
+| 4 | Patson | Brice| Louis| Ikram |
+| 5 | Aymar | Patson | Brice| Louis |
+| 6 | Michaël | Aymar | Patson | Brice |
+| 7 | Rachid | Michaël | Aymar | Patson |
