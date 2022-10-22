@@ -30,7 +30,7 @@ Enseignant :
 
 ## B. Liste ordonnées par ordre de priorité de toutes les User stories imaginées
 
-[Lien](https://github.com/users/Rachiid007/projects/3/views/2) vers la liste trié par priorité.
+[Lien](https://github.com/users/Rachiid007/projects/3/views/4) vers la liste trié par priorité.
 
 
 ### Template de User Story
