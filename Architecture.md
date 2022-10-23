@@ -21,7 +21,7 @@ TaalToolBox-App
 
 ###  Expliquer comment votre DB est concue
 
-Nous avons utilisé une base de données relationnelle (via PostgreSQL) car l'organisation des données par rapport à une DB noSQL (orienté document) nous paraissait plus approprié.
+Nous avons utilisé une base de données relationnelle (via PostgreSQL).
 
 **Diagrammes**
 
