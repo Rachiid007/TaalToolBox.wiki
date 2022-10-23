@@ -16,6 +16,7 @@
 * En tant qu'élève je souhaite pouvoir créer un compte afin d'avoir accès à plus de fonctionnalités. Complexité: 3/5
 * En tant qu'étudiant, je souhaite pouvoir me connecter à un compte que j'ai préalablement créé afin d'avoir accès à. de nouvelle fonctionnalités. 4/5
 * En tant qu'élève je souhaite visualiser les informations de mon profil. Complexité: 3/5
+* Les descriptions des différentes US sélectionnées peuvent être retrouvées sur cette [page-ci](https://github.com/users/Rachiid007/projects/3/views/1).
 
 
 ## Daily scrum meeting (Ikram):
