@@ -87,5 +87,7 @@ En ce qui concerne l'utilisation de git, nous créons une branche pour chaque fo
 
 
 ### Quels sont vos configurations ? (Fichiers de config à mettre dans le git, attention aux données sensibles.)
+Pour avoir accès a la db, nous disposons d'un docker compose qui peut du coup etre run avec la commande suivante
+``docker compose up -d ``
 
 ### Ne pas oublier de fournir les SCHEMAS utiles. (DB, UML, électronique, réseau, ..)
