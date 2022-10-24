@@ -18,6 +18,8 @@ TaalToolBox-App
 ```
 
 ### Expliquer comment votre application est structurée
+
+![](https://github.com/Rachiid007/projet-integration/blob/userLogin/architecture%20projet%20integration.png)
 Notre application est découpée en 02 grandes parties. 
 1. Une partie frontend via laquelle l'utilisateur pourra interagir avec l'application
 2. Une partie backend qui elle même est divisée en deux sous parties
@@ -79,6 +81,10 @@ Les endpoints ont pour but de respecter les principes REST et sont séparés en 
 
 
 ### Expliquer tout fonctionnement intéressant au sein de votre projet …
+
+En ce qui concerne l'utilisation de git, nous créons une branche pour chaque fonctionnalité à implémenter et une fois la fonctionnalité terminée, nous la fusionnons a la branche principale.
+
+
 
 ### Quels sont vos configurations ? (Fichiers de config à mettre dans le git, attention aux données sensibles.)
 
