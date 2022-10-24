@@ -18,8 +18,14 @@ TaalToolBox-App
 ```
 
 ### Expliquer comment votre application est structurée
+Notre application est découpée en 02 grandes parties. 
+1. Une partie frontend via laquelle l'utilisateur pourra interagir avec l'application
+2. Une partie backend qui elle même est divisée en deux sous parties
 
-###  Expliquer comment votre DB est concue
+     * L'API qui fournira toutes les routes vers les ressources dont disposent l'application.
+     * Base de données permettant de stocker les informations. Elle communiquera avec notre API via un ORM qui dans notre cas sera [TypeORM](https://typeorm.io/)
+
+###  Expliquer comment votre DB est conçue
 
 Nous avons utilisé une base de données relationnelle (via PostgreSQL).
 
