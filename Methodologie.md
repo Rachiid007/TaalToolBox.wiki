@@ -8,7 +8,20 @@ En termes de gestion du temps, nous utilisons **Clockify**, qui nous permet d'en
 
 ### Comment votre code est-il organisé ? Quel linter est utilisé ?
 
-Nous nous efforçons de suivre les meilleures pratiques/conventions de chaque langage/framework. Par exemple, Vue.js recommande d'avoir au moins deux mots pour les noms des composants afin d'éviter les conflits avec les éléments natifs du DOM. ([source](https://vuejs.org/style-guide/rules-strongly-recommended.html#base-component-names)). À titre d'exemple, nous respectons cette bonne pratique.
+Nous nous efforçons de suivre les meilleures pratiques/conventions de chaque langage/framework. 
+
+**JavaScript**
+
+Nous utilisons la nouvelle syntaxe ES6, pour profiter au maximum de la puissance de ce langage.
+
+**TypeScript**
+
+TypeScript c'est JavaScript avec une syntaxe pour les types. Il permet de détecter les erreurs plus tôt dans notre editeur qu'au cours de l'exécution. Dans le cadre d'un travail collaboratif, l'utilisation de Typescript est justifiée puisqu'elle permet à chacun de savoir ce que chaque variable, fonction, etc. peut contenir comme type.
+
+
+**Vue.js**
+
+Par exemple, Vue.js recommande d'avoir au moins deux mots pour les noms des composants afin d'éviter les conflits avec les éléments natifs du DOM. ([source](https://vuejs.org/style-guide/rules-strongly-recommended.html#base-component-names)). À titre d'exemple, nous respectons cette bonne pratique.
 
 Nous utilisons ESLint comme Linter car sans comparaison c'est de loin le meilleur pour le JavaScript. Étant donné que tous les membres de l'équipe utilisent VScode comme IDE et qu'ESLint fournit une extension pour cet IDE, des événements inattendus peuvent se produire si tous les membres n'ont pas les mêmes paramètres.
 
