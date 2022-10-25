@@ -18,4 +18,4 @@ Pour remédier au problème, nous avons créé un fichier "eslintrc.cjs", il nou
 ### Comment votre git est-il utilisé ?
 Avant d'injecter le code dans la branche "main", les membres doivent créer une "Pull Requests" et au minimum une autre personne doit la "review" afin de s'assurer que le code est compréhensif et maintenable dans le temps et aussi pour éviter les conflits. C'est M. Castiaux qui nous a conseillé de suivre cette méthode car selon son expérience c'est ce qui se fait le plus dans l'industrie.
 
-Les messages de commits devront respecter la convention de commit 1.0, cela nous permettra de comprendre plus aisément l'objectif de chaque commit avant de l'ouvrir et voir ce qu'il contient.
+Les messages de commits devront respecter la spécification des messages de [Commits Conventionnels 1.0.0](https://www.conventionalcommits.org/fr/v1.0.0/), cela nous permettra de comprendre plus aisément l'objectif de chaque commit avant de l'ouvrir et voir ce qu'il contient. Pour être encore plus explicite, nous utilisons des Emoji pour nos messages de commits, ceux-ci proviennent essentiellement du site [gitmoji.dev](https://gitmoji.dev/).
