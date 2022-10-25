@@ -19,9 +19,24 @@
 
 Les descriptions des différentes US sélectionnées peuvent être retrouvées sur cette [page-ci](https://github.com/users/Rachiid007/projects/3/views/1).
 
-
 ## Daily scrum meeting (Ikram):
 
+ Nous nous réunissons chaque week-end à partir de 10h (soit le samedi, soit le dimanche), via Discord pour nos réunions ainsi que nos échanges réguliers. 
+ Nous commençons toujours par un tour de table avec les avancements du travail de chacun et si il y a des difficultés rencontrés.
+ 
+Réunion du samedi 8 octobre 2022 (de 10h à 11h)
+En présence des 7 membres du groupes.
+- choix des US
+
+Réunion du dimanche 16 octobre 2022 (de 10h à 11h)
+En présence des 7 membres du groupes.
+- choix des US personnelles et review du sprint précédent.
+
+Réunion du samedi 22 octobre 2022 (de 10h à 11h)
+En présence des 7 membres du groupes.
+- répartition des tâches wiki, 
+- rappel d'update Clokify et suivis des tâches avant le sprint de mardi.
+- voter pour un choix de technologie mobile dans les plus brefs délais sur notre serveur discord.
 
 ## Sprint Review (Rachid):
 
