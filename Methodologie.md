@@ -2,11 +2,13 @@
 
 Nous avons créé un serveur Discord qui permet de communiquer et d'échanger des notes et des informations utiles au sein de l'équipe. Nous l'utilisons également pour nos réunions.
 
-Nous utilisons GitHub Projet en tant que gestionnaire des tâches car celui-ci est très ergonomique et permet à l'équipe de savoir directement qui est sur quelle tâche afin d'éviter que plusieurs membres font du travail redondant.
+Nous utilisons **GitHub Projet** en tant que gestionnaire des tâches car celui-ci est très ergonomique et permet à l'équipe de savoir directement qui est sur quelle tâche afin d'éviter que plusieurs membres font du travail redondant.
+
+En termes de gestion du temps, nous utilisons **Clockify**, qui nous permet d'encoder le temps consacré à chaque tâche.
 
 ### Comment votre code est-il organisé ? Quel linter est utilisé ?
 
-Nous nous efforçons de suivre les meilleures pratiques/conventions de chaque langage/framework. Par exemple, Vue.js recommande d'avoir au moins deux mots pour les noms des composants afin d'éviter les conflits avec les éléments natifs du DOM natifs existants. ([source](https://vuejs.org/style-guide/rules-strongly-recommended.html#base-component-names)).
+Nous nous efforçons de suivre les meilleures pratiques/conventions de chaque langage/framework. Par exemple, Vue.js recommande d'avoir au moins deux mots pour les noms des composants afin d'éviter les conflits avec les éléments natifs du DOM natifs existants. ([source](https://vuejs.org/style-guide/rules-strongly-recommended.html#base-component-names)). À titre d'exemple, nous respectons cette bonne pratique.
 
 Nous utilisons ESLint comme Linter car sans comparaison c'est de loin le meilleur pour le JavaScript. Étant donné que tous les membres de l'équipe utilisent VScode comme IDE et qu'ESLint fournit une extension pour cet IDE, des événements inattendus peuvent se produire si tous les membres n'ont pas les mêmes paramètres.
 
