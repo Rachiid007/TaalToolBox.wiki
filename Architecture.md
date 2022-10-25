@@ -56,6 +56,8 @@ Nous avons utilisé une base de données relationnelle (via PostgreSQL).
 **Reward** contient la liste des accomplissements.
 
 **Answer** contient la liste des choix des réponses possible par l'utilisateur ainsi que leurs poids.
+
+**Proficiency** contient le poids du niveau de maîtrise de l'élève.
  
  
 ### Présentation des APIs
