@@ -8,6 +8,7 @@
 6. [Sprints](https://github.com/Rachiid007/projet-integration/wiki/Sprints)<br>
 * [Sprint 1](https://github.com/Rachiid007/projet-integration/wiki/Sprint1)<br>
 * [Sprint 2](https://github.com/Rachiid007/projet-integration/wiki/Sprint-2)<br>
+* [Sprint 3](https://github.com/Rachiid007/projet-integration/wiki/Sprint-3)<br>
 7. [Technologies](https://github.com/Rachiid007/projet-integration/wiki/Technologies)<br>
 8. [Méthodologie](https://github.com/Rachiid007/projet-integration/wiki/Methodologie)<br>
 9. [Architecture/Schémas](https://github.com/Rachiid007/projet-integration/wiki/Architecture)<br>
