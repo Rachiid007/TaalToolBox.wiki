@@ -42,3 +42,7 @@ En présence des 7 membres du groupes.
 
 
 ## Sprint Retrospective (Michaël):
+
+- Améliorer la communication dans le groupe pour lier frontend et backend
+- Bien penser à supprimer les branches qui ne sont plus utilisées et guarder les branches un maximum à jour par rapport au main.
+- Quand une fonctionnalité est terminée, on la met dans le main, on ne met pas d'autres fonctionnalité en plus dans la branche !
