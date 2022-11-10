@@ -39,6 +39,15 @@ En présence des 7 membres du groupes.
 - voter pour un choix de technologie mobile dans les plus brefs délais sur notre serveur discord.
 
 ## Sprint Review (Rachid):
+Le projet à été présenté au client, à M. VAN DORMAEL et à M. NOËL.
+Quelques pages ont été créés et démontrer au client. Celui-ci est content du résultat mais souhaite quelques améliorations.
+
+### Points à améliorer :
+- 
+
+
+### Points à réfléchir :
+
 
 
 ## Sprint Retrospective (Michaël):
