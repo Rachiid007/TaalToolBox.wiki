@@ -41,6 +41,7 @@ En présence des 7 membres du groupes.
 ## Sprint Review (Rachid):
 Le projet à été présenté au client, à M. VAN DORMAEL et à M. NOËL.
 Quelques pages ont été créés et démontrer au client. Celui-ci est content du résultat mais souhaite quelques améliorations.
+La plupart des US qui avaient été prévues pour ce sprint ont été implémenté à l'exception de quelqu'une. Pour la prochaine fois, nous allons améliorer les objectifs dans l'objectif de les atteindre.
 
 Le client est content de l'avancement du projet et a relevé quelques éléments à améliorer:
 - Corriger un bug sur la carte pour pouvoir fermer les popup.
