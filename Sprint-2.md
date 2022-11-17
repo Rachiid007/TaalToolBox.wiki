@@ -42,12 +42,11 @@ En présence des 7 membres du groupes.
 Le projet à été présenté au client, à M. VAN DORMAEL et à M. NOËL.
 Quelques pages ont été créés et démontrer au client. Celui-ci est content du résultat mais souhaite quelques améliorations.
 
-### Points à améliorer :
-- 
-
-
-### Points à réfléchir :
-
+Le client est content de l'avancement du projet et a relevé quelques éléments à améliorer:
+- Corriger un bug sur la carte pour pouvoir fermer les popup.
+- Finaliser les flashcards pour que le système fonctionne correctement et implémenter un système de poids
+- Créer une version mobile du drag and learn 
+- Améliorer la connexion inscription et implémenter les rôles 
 
 
 ## Sprint Retrospective (Michaël):
