@@ -3,7 +3,7 @@
 ## Test unitaires + code covergae
 
 ### Frontend
-Nous avons utilisé le framework [Vitest](https://vitest.dev/) pour les tests unitaires. Nous l'avons choisi car notre front à été developper avec [ViteJS](https://vitejs.dev/) et c'est ce qui est recommander de la part de Vue.js [ref](https://vuejs.org/guide/scaling-up/testing.html#recommendation)
+Puisque notre frontend est développé avec le framework Vuejs, il recommande l'utilisation du module bundler Vitejs. Nous nous sommes conformés à cette recommandation, de plus, il nous fournit un autre cadre pour l'exécution de tests appelé Vitest. C'est ce que nous avons utilisé pour nos tests unitaires, de composant et E2E. [ref](https://vuejs.org/guide/scaling-up/testing.html#recommendation)
 
 ### Backend
 Nest.js préconfigure pour nous le framework JEST pour les test ...
