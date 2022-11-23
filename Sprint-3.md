@@ -40,6 +40,7 @@ Pour le prochain sprint, le client à suggérer quelques améliorations à éffe
 
 - Notre code arrive à un point où il est de plus en plus difficile de le maintenir et de le comprendre
 - Toutes les US n'ont pas été achevées
+- Lorsqu'on push sur la branche _main_, quelque bugs surviennent et nous empêche de déployer l'application
 
 ### Ce que nous allons changer pour le prochain sprint
 
