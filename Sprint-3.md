@@ -18,7 +18,16 @@
 ## Daily scrum meeting ():
 
  
-## Sprint Review ():
+## Sprint Review (Patson):
 
+Nous avons fait une démonstration au client des Users Stories qui ont été achevé. C'était plus une démonstration technique portant sur des améliorations car de nouvelles parties de l'application n'ont pas encore été implémenté.
+
+Quelques Tests sont à compléter pour les US qui ont été achever et se feront en parallèle avec le prochain sprint.
+
+Pour le prochain sprint, le client à suggérer quelques améliorations à éffectuer et à ainsi mis l'accent sur certains points:
+
+- Pour le jeu du drag and drop, le client voudrait qu'on puisse créer une activité qui puisse s'adapter à tous les écrans
+- Création de l'activité principale et choisir une position sur la carte pour créer une activité
+- Finaliser les activités pour que le système fonctionne correctement et implémenter un système de poids
 
 ## Sprint Retrospective ():
