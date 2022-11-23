@@ -41,6 +41,7 @@ Pour le prochain sprint, le client à suggérer quelques améliorations à éffe
 - Notre code arrive à un point où il est de plus en plus difficile de le maintenir et de le comprendre
 - Toutes les US n'ont pas été achevées
 - Lorsqu'on push sur la branche _main_, quelque bugs surviennent et nous empêche de déployer l'application
+- Manque de temps
 
 ### Ce que nous allons changer pour le prochain sprint
 
@@ -51,3 +52,4 @@ Pour le prochain sprint, le client à suggérer quelques améliorations à éffe
 - Penser à l'accessibilité
 - Pipeline CI/CD
 - Refactoriser le code
+- Intégrer la reconnaissance vocale dans le cadre du cours de traitement des signaux et données
