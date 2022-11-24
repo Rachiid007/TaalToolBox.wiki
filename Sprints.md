@@ -40,7 +40,7 @@ Liste des responsables par sprint:
 | 1 | Ikram | Rachid | Michaël | Aymar | 
 | 2 | Louis | Ikram | Rachid | Michaël |
 | 3 | Brice | Louis| Patson| Rachid |
-| 4 | Patson | Brice| Louis| Ikram |
+| 4 | Patson | Brice| Aymar | Ikram |
 | 5 | Aymar | Patson | Brice| Louis |
 | 6 | Michaël | Aymar | Patson | Brice |
 | 7 | Rachid | Michaël | Aymar | Patson |
