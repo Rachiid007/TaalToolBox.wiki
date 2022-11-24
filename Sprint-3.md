@@ -28,6 +28,8 @@ Pour le prochain sprint, le client à suggérer quelques améliorations à éffe
 - Création de l'activité principale et choisir une position sur la carte pour créer une activité
 - Finaliser les activités pour que le système fonctionne correctement et implémenter un système de poids
 
+A la suite de la réunion une liste de tâche qui comporte toutes les améliorations et les fonctionnalités à effectuer pour le prochain sprint a été établie et est disponible via ce [todo](https://github.com/Rachiid007/projet-integration/tree/todo#readme). 
+
 ## Sprint Retrospective (Rachid):
 
 ### Ce qui a fonctionné
