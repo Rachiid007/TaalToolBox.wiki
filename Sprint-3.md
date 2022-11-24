@@ -16,8 +16,13 @@
 
 ## Daily scrum meeting (Louis):
 Les réunions ont lieux sur discord.
-* 5/11: De 10h à 13h30: Répartition des tâches techniques. -> Présence des 7 membres du groupe.
-* 12/11: De 14h à 17h: Review du sprint précédent + remplissage du wiki. -> présence des 7 membres du groupe.
+
+5/11: De 10h à 13h30 -> Présence des 7 membres du groupe.
+*  Répartition des tâches techniques
+
+12/11: De 14h à 17h: -> présence des 7 membres du groupe.
+* Review du sprint précédent 
+* Remplissage du wiki
 
 ## Sprint Review (Patson):
 
