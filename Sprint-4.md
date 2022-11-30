@@ -2,6 +2,8 @@
 
 ## Sprint planning meeting (Patson):
 
+En tant que professeur, je veux consulter l’état d'avancement dans apprentissages des élèves afin de visualiser leur progression#66
+
 En tant que créateur je souhaite entrer l'adresse pour créer une nouvelle activité sur la map
 
 En tant que créateur je souhaite entrer les informations concernant une nouvelle activité afin de valider la création d'une nouvelle activité
