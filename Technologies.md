@@ -47,7 +47,7 @@ Inconvenients:
 
 ### JUSTIFICATION DES CHOIX DE TECHNOLOGIES
 
-Apres avoir parcouru toutes les technologies listées plus haut, il en ressort qu'elles se valent toutes et sont tout a fait aptes à mener à bien ce projet. Ceci dit pour des raisons pédagogiques, nous avons décidé d'un commun d'accord de travailler avec Vue.js  .
+Apres avoir parcouru toutes les technologies listées plus haut, il en ressort qu'elles se valent toutes et sont tout a fait aptes à mener à bien ce projet. Ceci dit pour des raisons pédagogiques, nous avons décidé d'un commun d'accord de travailler avec Vue.js .
 
 
 
@@ -114,14 +114,16 @@ Comme les codes React Native ne sont pas générés en interne, il peut devenir 
 
 Nous avons décidé d'utiliser flutter pour deux raisons.  Premièrement son caractère innovant et deuxième pour des raisons pédagogiques 
 
+ERRATUM: Nous n'avons finalement pas utilisé Flutter comme prévu par manque de temps. Nous avons donc décidé de faire du responsive pour la page web.
+Il faut préciser que certaine page ne sont pas responsive car ce sont des pages Administrateurs ou Créateur ([Voir roles pour détails](https://github.com/Rachiid007/projet-integration/wiki/Backlog)) et ne sont pas sensé être utilisé sur un téléphone. 
 
-
+Pour cela nous allons donc utiliser des outils CSS pour adapter le "laylout" de la page en fonction de la largeur de l'écran. Notamment les "Media Queries".
 
 ## Backend
 
 **1. Symfony : **
 
-puissant framework PHP, il offre une grande flexibilité.
+Puissant framework PHP, il offre une grande flexibilité.
 
 * une grande communauté derrière, de la documentation forum etc..
 
