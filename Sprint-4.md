@@ -30,7 +30,7 @@ En tant que professeur je souhaite rajouter des élèves via un formulaire ou un
 
 ## Sprint Review (Aymar):
 - 7 membres du groupe présent
-- Date : Jeudi 1/12/20222
+- Date : Jeudi 1/12/2022
 
 Nous avons fait une démonstration au client sur toutes les fonctionnalités qu'il nous avait demandé de perfectionner.
 
