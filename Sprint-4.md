@@ -41,6 +41,6 @@ Nous avons fait une démonstration au client sur toutes les fonctionnalités qu'
 - Rendre disponible uniquement une activité principale lorsque l'utilisateur se rend pour la première fois au jeu.
 
 Chaque membre du groupe était présent et a eu l'opportunité de présenter au client son travail qu'il avait effectué lors du sprint .<br><br>
-A fin de notre présentation le client était satisfait sur le travail réalisé .
+A la fin de notre présentation le client était satisfait sur le travail réalisé .
 
 ## Sprint Retrospective (Ikram):
