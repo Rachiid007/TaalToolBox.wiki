@@ -29,9 +29,12 @@ En tant que professeur je souhaite rajouter des élèves via un formulaire ou un
 ## Daily scrum meeting (Brice):
 
 ## Sprint Review (Aymar):
+- 7 membres du groupe
+- Date : Jeudi 1/12/20222
+
 Nous avons fait une démonstration au client sur toutes les fonctionnalités qu'il nous avait demandé de perfectionner.
 
-Ces fonctionnalités portent sur :
+### Ces fonctionnalités portent sur :
 
 - la création complète d'une nouvelle activité sur la carte.
 - améliorer "DragAndLearn" pour être en mesure de créer des activités pour les versions de sites Web et mobiles.
