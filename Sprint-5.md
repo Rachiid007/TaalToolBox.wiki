@@ -1,11 +1,11 @@
 # Sprint 5
 
-## Sprint planning meeting ():
+## Sprint planning meeting (Aymar):
 
 ### US choisies
 
-## Daily scrum meeting ():
+## Daily scrum meeting (Patson):
 
-## Sprint Review ():
+## Sprint Review (Brice):
 
-## Sprint Retrospective ():
+## Sprint Retrospective (Louis):
