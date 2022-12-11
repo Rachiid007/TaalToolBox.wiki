@@ -112,7 +112,6 @@ Comme les codes React Native ne sont pas générés en interne, il peut devenir 
 
 ### JUSTIFICATION DES CHOIX DE TECHNOLOGIES
 
-Pour des raisons de temps, nous avons decidé de partir sur une solution web adaptable au mobile via du responsive design
 
 ERRATUM: Nous n'avons finalement pas utilisé Flutter comme prévu par manque de temps. Nous avons donc décidé de faire du responsive pour la page web.
 Il faut préciser que certaine page ne sont pas responsive car ce sont des pages Administrateurs ou Créateur ([Voir roles pour détails](https://github.com/Rachiid007/projet-integration/wiki/Backlog)) et ne sont pas sensé être utilisé sur un téléphone. 
