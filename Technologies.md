@@ -114,7 +114,7 @@ Comme les codes React Native ne sont pas générés en interne, il peut devenir 
 
 
 ERRATUM: Nous n'avons finalement pas utilisé Flutter comme prévu par manque de temps. Nous avons donc décidé de faire du responsive pour la page web.
-Il faut préciser que certaine page ne sont pas responsive car ce sont des pages Administrateurs ou Créateur ([Voir roles pour détails](https://github.com/Rachiid007/projet-integration/wiki/Backlog)) et ne sont pas sensé être utilisé sur un téléphone. 
+Il faut préciser que certaine page ne sont pas responsive car ce sont des pages Administrateurs ou Créateur ([Voir roles pour détails](https://github.com/Rachiid007/projet-integration/wiki/Backlog)) et ne sont pas sensées être utilisé sur un téléphone. 
 
 Pour cela nous allons donc utiliser des outils CSS pour adapter le "laylout" de la page en fonction de la largeur de l'écran. Notamment les "Media Queries".
 
