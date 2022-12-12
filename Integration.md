@@ -1,17 +1,23 @@
 # Intégration
 
 ## 1 Développement Web
+
 Notre projet consiste en une application web et mobile. nous voulons découvrir de nouvelles Technologies pour nous améliorer. Le but ultime consiste à créer une application native en parallèle.
 
 ## 2 Développement Mobile
-En parallèle de l'application web, nous avons une application mobile. Notre premier choix se portait sur Flutter pour son caractère innovant. Finalement, en raison du manque de temps, nous avons décidé de faire du responsive pour la page web, et ainsi pouvoir implémenter plus de fonctionnalités.
+
+En parallèle de l'application web, nous souhaitons créer une application mobile. Au début, nous avons voulus créer une application native avec le kit de dévelopement Flutter ou le framework Ionic mais nous avons vite compris que nous n'avions pas assez de temps pour apprendre ces technologies. Nous avons donc décidé de rester sur notre application web et de la rendre responsive pour qu'elle soit utilisable sur mobile. Ce qui nous a permis d'avançer plus vite et de nous concentrer sur l'essentiel du projet.
 
 ## 3 Anthropologie et Déontologie & RSE
+
 Notre projet répond à la l'[objectif n°4 des ODD](https://www.un.org/sustainabledevelopment/fr/education/) : Assurer l’accès de tous à une éducation de qualité, sur un pied d’égalité, et promouvoir les possibilités d’apprentissage tout au long de la vie.
 
 ## 4 Administration système
-Notre application serra de toute évidences hébergée sur un serveur. La configuration de se serveur serra ainsi effectuée par nos soins comme appris lors du cours d'administration système de deuxième année. Le Backend, la DB et le Frontend seront tous hébergé sur le même vps.
-On ajoutera également un proxyWeb qui sera la seul partie du système qui sera .
+
+Nous avons décidé d'herberger notre application par nos soins afin d'appliquer les connaissances acquises en cours. Nous avons donc décidé d'utiliser un VPS. Nous avons choisi un VPS chez [OVH](https://www.ovh.com/fr/vps/).
+Nous allons donc en louer un chez OVH ainsi le nom de domaine `taaltoolbox.be`. Nous allons utiliser Docker pour la gestion des conteneurs. Nous aurons 4 conteneurs : un pour le Reverse Proxy, un pour le frontend, un pour le backend et un pour la base de données. Nous avons choisi d'utiliser Nginx comme Reverse Proxy. Nous avons choisi d'utiliser Nginx comme serveur web.
 
 ## 5 Sécurité des réseaux
-L'application ainsi que le serveur qui l'héberge seront adéquatement sécurisés avec les méthodes que nous apprendrons lors du cours Sécurité des réseaux.
+
+Notre application sera hébergée sur un VPS. Nous avons donc besoin de sécuriser celui-ci. Nous avons donc voulus appliquer les bonnes pratiques de sécurité pour éviter les attaques de type DDOS, XSS, SQLi, etc.
+Tous d'abord nous avons mis en place un firewall avec UFW. Nous avons ensuite mis en place un certificat SSL pour sécuriser les échanges entre le client et le serveur. Nous avons également mis en place un proxyWeb qui permet de sécuriser les échanges entre le client et le serveur. Enfin, nous avons mis en place un système de fail2ban qui permet de bloquer les attaques de type brute force. Nous avons également mis en place un système de log qui permet de garder une trace de toutes les actions effectuées sur le serveur.
