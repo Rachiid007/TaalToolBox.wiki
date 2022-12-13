@@ -44,3 +44,16 @@ Chaque membre du groupe était présent et a eu l'opportunité de présenter au 
 A la fin de notre présentation le client était satisfait sur le travail réalisé .
 
 ## Sprint Retrospective (Ikram):
+1/12/22 
+En présence de tous les membres de l’équipe.
+Dernière ligne droite avant la fin du projet, il nous reste beaucoup de tâches/US à clôturer.
+Points positifs :
+•	Feedback positif et encourageant du client.
+•	De façon général tout le groupe est investi dans le projet. 
+Points négatifs :
+•	Le travail de membres du groupe a été supprimé du GitHub.
+•	Nos branches ont été cassés suite à un force push dans notre main, nous avons dû les rebase sur la nouvelle branche main.
+Amélioration à prévoir :
+•	Ne pas modifier une branche d’un autre membre du groupe sans son accord préalable.
+•	Ne jamais faire de force push sur le main!
+Merci à monsieur Castiaux de nous avoir aidé à résoudre ces problèmes.
