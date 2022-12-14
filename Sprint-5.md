@@ -14,10 +14,11 @@ Date : Jeudi 8/12/2022<br>
 
 ## Daily scrum meeting (Patson):
 
-Dimanche 11/12 - 10h: mise au point sur l'avancement des tâches pour la fin du projet 
-Tous les membres du groupe présents
+Dimanche 11/12 - 10h: Tous les membres du groupe présents,
 
-Discussion sur la mise en place du VPS et sur l'implémentation du projet de TDS
+-> Mise au point sur l'avancement des tâches pour la fin du projet.
+
+-> Discussion sur la mise en place du VPS et sur l'implémentation du projet de TDS
 
 ## Sprint Review (Brice):
 
