@@ -43,6 +43,10 @@ Nous avons décidé de tester uniquement les contrôleurs et pas les services ca
 - [learn_domain](https://github.com/Rachiid007/TaalToolBox/tree/main/BACKEND/src/learn_domain)
 - [schoolclass](https://github.com/Rachiid007/TaalToolBox/tree/main/BACKEND/src/schoolclass)
 - [user_response](https://github.com/Rachiid007/TaalToolBox/tree/main/BACKEND/src/user_response)
+
+### Tests Coverage
+![image](https://user-images.githubusercontent.com/71372488/207713928-de2ef19e-66a9-41e8-b861-8e6360b73cce.png)
+![image](https://user-images.githubusercontent.com/71372488/207714030-7656488e-3f93-434b-b0d9-6c9643a6a0c8.png)
 ### Tests d'intégration
 
 ### Tests End 2 End
