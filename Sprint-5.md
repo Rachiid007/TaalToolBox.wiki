@@ -3,12 +3,11 @@
 ## Sprint planning meeting (Aymar):
 
 ### US choisies
-- Administrateur - rajouter des classes via un formulaire
-- * #67
-- Créateur - Donner les informations sur le nouveau niveau
-- Créateur: choisir l'emplacement de l'activité sur la carte
-- Eleve - Commencez par l'activité principale
-- * # 67
+- Administrateur - rajouter des classes via un formulaire #135
+- Créateur - Donner les informations sur le nouveau niveau #120
+- Créateur: choisir l'emplacement de l'activité sur la carte #115
+- Elève - Commencez par l'activité principale #119
+
 ## Daily scrum meeting (Patson):
 
 ## Sprint Review (Brice):
