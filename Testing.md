@@ -8,7 +8,8 @@ Puisque notre frontend est développé avec le framework Vuejs, il recommande l'
 
 Les fichiers qui ont été testé:
 - page pour le choix d'activité
-  - #1 [Activité test](https://github.com/Rachiid007/TaalToolBox/tree/main/WEB/src/components/__tests__/activities)
+  - 1. [Activité test](https://github.com/Rachiid007/TaalToolBox/tree/main/WEB/src/components/__tests__/activities)
+
 - page pour "DragAndLearn"
 
 - page pour "FlashCard"
