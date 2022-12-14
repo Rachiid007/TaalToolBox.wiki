@@ -50,9 +50,9 @@ Nous avons décidé de tester uniquement les contrôleurs et pas les services ca
 ### Tests d'intégration
 
 ### Tests End 2 End
+Pour les tests End2End, on a utilisé "Jest" pour intégrer les tests sur tout le service du Back-end et la base de donnée
 
-Pour les tests End2End, on a utilisé "Jest" 
-
-Cypress
-
+#### Tests pour le service BACKEND et DB:
+[app.e2e-spec.ts](https://github.com/Rachiid007/TaalToolBox/blob/main/BACKEND/test/app.e2e-spec.ts)
+[jest-e2e.json](https://github.com/Rachiid007/TaalToolBox/blob/main/BACKEND/test/jest-e2e.json)
 ### Bilan (Qu'avez-vous réalisé comme tests ? Quand ? Comment ? De Quel type ? Que lest votre point de vue ? )
