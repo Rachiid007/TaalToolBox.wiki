@@ -51,6 +51,8 @@ Nous avons décidé de tester uniquement les contrôleurs et pas les services ca
 
 ### Tests End 2 End
 
+Pour les tests End2End, on a utilisé "Jest" 
+
 Cypress
 
 ### Bilan (Qu'avez-vous réalisé comme tests ? Quand ? Comment ? De Quel type ? Que lest votre point de vue ? )
