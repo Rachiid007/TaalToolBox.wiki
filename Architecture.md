@@ -35,6 +35,8 @@ Nous avons utilisé une base de données relationnelle (via PostgreSQL).
 
 ![image](https://user-images.githubusercontent.com/71373221/197393147-1dea998f-08b2-4fd8-b9db-bbe1ca297ce3.png)
 
+Ce diagramme décrit toutes les tables que contient notre DB ainsi que leurs relations (Clé étrangères, …). Il décrit également les champs de chacune de ces tables. Voici une description de chacune de ces tables : 
+
 **Role** contient la liste des rôles des utilisateurs: Elève, Enseignant, Administrateur, Créateur
 
 **Users** permet de stocker tous les utilisateurs de l'application. Le champs langue permet de définir la langue des utilisateurs, chaque élève appartiendra à une et une seule école (table **school**) et une et une seule classe (table **schoolclass**).
@@ -84,12 +86,12 @@ Les endpoints ont pour but de respecter les principes REST et sont séparés en 
 
 ### Expliquer tout fonctionnement intéressant au sein de votre projet …
 
-En ce qui concerne l'utilisation de git, nous créons une branche pour chaque fonctionnalité à implémenter et une fois la fonctionnalité terminée, nous la fusionnons a la branche principale.
+En ce qui concerne l'utilisation de git, nous créons une branche pour chaque fonctionnalité à implémenter et une fois la fonctionnalité terminée, nous la fusionnons a la branche principale (main).
 
 
 
 ### Quels sont vos configurations ? (Fichiers de config à mettre dans le git, attention aux données sensibles.)
 Pour avoir accès a la db, nous disposons d'un docker compose qui peut du coup etre run avec la commande suivante
-``docker compose up -d ``
+``docker compose up -d ``. Cette commande créera un conteneur qui prendra comme image l’image de Postgre, et dans lequel sera stocker notre DB. Les variables d’environnement sont contenu dans un fichier .env. Attention, ce fichier n’est pas hébergé sur le repository github et doit donc être créer dans le dossier BACKEND. Vous pourrez y décrire toutes les variables d’environnement.
 
 ### Ne pas oublier de fournir les SCHEMAS utiles. (DB, UML, électronique, réseau, ..)
