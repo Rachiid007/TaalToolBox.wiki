@@ -29,6 +29,9 @@ On a décidé mocker nos tests pour simuler le comportement des fonctions:
 
 Nest.js préconfigure pour nous le framework JEST pour les test ...
 [ref](https://docs.nestjs.com/fundamentals/testing#unit-testing)
+
+Nous avons décidé de tester uniquement les contrôleurs et pas les services car , dans notre cas, en testant un contrôleur on test aussi le service qui est lié.
+
 #### Les Fichiers en backend qui ont été testé:
 - [activity](https://github.com/Rachiid007/TaalToolBox/tree/main/BACKEND/src/activity)
 - [answer](https://github.com/Rachiid007/TaalToolBox/tree/main/BACKEND/src/answer)
