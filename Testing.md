@@ -6,7 +6,7 @@
 
 Puisque notre frontend est développé avec le framework Vuejs, il recommande l'utilisation du module bundler Vitejs. Nous nous sommes conformés à cette recommandation, de plus, il nous fournit un autre cadre pour l'exécution de tests appelé Vitest. C'est ce que nous avons utilisé pour nos tests unitaires, de composant et E2E. [ref](https://vuejs.org/guide/scaling-up/testing.html#recommendation)
 
-On a décidé mocker nos testes simuler le comportement des fonctions:
+On a décidé mocker nos tests pour simuler le comportement des fonctions:
 
 #### Les fichiers qui ont été testé:
 - Page pour le choix d'activité
