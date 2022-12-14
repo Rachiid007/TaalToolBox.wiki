@@ -14,7 +14,14 @@ Les fichiers qui ont été testé:
   1. [ButtonValidation](https://github.com/Rachiid007/TaalToolBox/blob/main/WEB/src/components/__tests__/card/ButtonValidation.spec.ts)
   2. [MainCard](https://github.com/Rachiid007/TaalToolBox/blob/main/WEB/src/components/__tests__/card/MainCard.spec.ts)
   3. [RemainingCard](https://github.com/Rachiid007/TaalToolBox/blob/main/WEB/src/components/__tests__/card/RemainingCard.spec.ts)
+- Formulaire pour ajouter les cartes
+  1. [AddFormCard](https://github.com/Rachiid007/TaalToolBox/blob/main/WEB/src/components/__tests__/card/add/AddCardForm.spec.ts)
+  2. [LittleCard](https://github.com/Rachiid007/TaalToolBox/blob/main/WEB/src/components/__tests__/card/add/LittleCard.spec.ts)
+  3. [ListLittleCard](https://github.com/Rachiid007/TaalToolBox/blob/main/WEB/src/components/__tests__/card/add/ListLittleCard.spec.ts)
 - Page pour "FlashCard"
+  1. [DragAndLearn](https://github.com/Rachiid007/TaalToolBox/blob/main/WEB/src/components/__tests__/dragAndDrop/DragAndDrop.spec.ts)
+  2. [DragAndLearnTeacher](https://github.com/Rachiid007/TaalToolBox/blob/main/WEB/src/components/__tests__/dragAndDrop/DragAndDropTeacher.spec.ts)
+  3. [DragAndLearnMobile](https://github.com/Rachiid007/TaalToolBox/blob/main/WEB/src/components/__tests__/dragAndDrop/DragAndDropMobile.spec.ts)
 
 ### Backend
 
