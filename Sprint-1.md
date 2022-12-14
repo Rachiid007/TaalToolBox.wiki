@@ -2,6 +2,8 @@
 
 ## US choisies 
 
+En présences de tous les membres du groupes.
+
  1. En tant qu'élève, je souhaite avoir accès au jeu de flashcard à partir d'une application sur mon téléphone. Complexité: 3/5
  2. En tant qu'élève, je souhaite pouvoir choisir le nombre de carte à jouer. Complexité: 3/5
  3. En tant qu'élève, je souhaite avoir le nombre de carte que j'ai choisi aléatoirement. Complexité: 3/5
