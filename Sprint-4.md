@@ -22,6 +22,9 @@ En tant qu'administrateur je souhaite rajouter des classes via un formulaire [#1
 
 En tant que professeur je souhaite rajouter des élèves via un formulaire ou un excel afin d'inscrire des élèves dans leurs classes  [#45](https://github.com/Rachiid007/TaalToolBox/issues/45). Complexité: 3/5
 
+En tant que professeur, je souhaite pouvoir filtrer mes classes par année afin d'avoir un accès directe à mes différentes classes.
+[#60](https://github.com/Rachiid007/TaalToolBox/issues/60). Complexité: 3/5
+
 
 
 ### US choisies
