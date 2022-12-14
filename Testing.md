@@ -28,8 +28,16 @@ Puisque notre frontend est développé avec le framework Vuejs, il recommande l'
 Nest.js préconfigure pour nous le framework JEST pour les test ...
 [ref](https://docs.nestjs.com/fundamentals/testing#unit-testing)
 #### Les Fichiers en backend qui ont été testé:
-
-
+- [activity](https://github.com/Rachiid007/TaalToolBox/tree/main/BACKEND/src/activity)
+- [answer](https://github.com/Rachiid007/TaalToolBox/tree/main/BACKEND/src/answer)
+- [cards](https://github.com/Rachiid007/TaalToolBox/tree/main/BACKEND/src/cards)
+- [cards_theme](https://github.com/Rachiid007/TaalToolBox/tree/main/BACKEND/src/cards_theme)
+- [category](https://github.com/Rachiid007/TaalToolBox/tree/main/BACKEND/src/category)
+- [drag_and_drop](https://github.com/Rachiid007/TaalToolBox/tree/main/BACKEND/src/drag_and_drop)
+- [lang](https://github.com/Rachiid007/TaalToolBox/tree/main/BACKEND/src/lang)
+- [learn_domain](https://github.com/Rachiid007/TaalToolBox/tree/main/BACKEND/src/learn_domain)
+- [schoolclass](https://github.com/Rachiid007/TaalToolBox/tree/main/BACKEND/src/schoolclass)
+- [user_response](https://github.com/Rachiid007/TaalToolBox/tree/main/BACKEND/src/user_response)
 ### Tests d'intégration
 
 ### Tests End 2 End
