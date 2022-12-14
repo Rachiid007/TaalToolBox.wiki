@@ -47,12 +47,19 @@ Nous avons décidé de tester uniquement les contrôleurs et pas les services ca
 ### Tests Coverage
 ![image](https://user-images.githubusercontent.com/71372488/207713928-de2ef19e-66a9-41e8-b861-8e6360b73cce.png)
 ![image](https://user-images.githubusercontent.com/71372488/207714030-7656488e-3f93-434b-b0d9-6c9643a6a0c8.png)
-### Tests d'intégration
-
+ 
 ### Tests End 2 End
 Pour les tests End2End, on a utilisé "Jest" pour intégrer les tests sur tout le service du Back-end et la base de donnée
 
 #### Tests pour le service BACKEND et DB:
-[app.e2e-spec.ts](https://github.com/Rachiid007/TaalToolBox/blob/main/BACKEND/test/app.e2e-spec.ts)
-[jest-e2e.json](https://github.com/Rachiid007/TaalToolBox/blob/main/BACKEND/test/jest-e2e.json)
+- [app.e2e-spec.ts](https://github.com/Rachiid007/TaalToolBox/blob/main/BACKEND/test/app.e2e-spec.ts)
+- [jest-e2e.json](https://github.com/Rachiid007/TaalToolBox/blob/main/BACKEND/test/jest-e2e.json)
 ### Bilan (Qu'avez-vous réalisé comme tests ? Quand ? Comment ? De Quel type ? Que lest votre point de vue ? )
+
+On a réalisé les tests 2 types de tests:
+
+#### Test unitaire:
+- Pour le FrontEnd, on a utilisé: ViTest [lien](https://vitest.dev/api/)
+- Pour le BackEnd , on a utilisé: Jest [lien](https://docs.nestjs.com/fundamentals/testing)
+#### Test End2End:
+- Pour les tests e2e, on a utilisé: Jest [lien](https://docs.nestjs.com/fundamentals/testing) 
