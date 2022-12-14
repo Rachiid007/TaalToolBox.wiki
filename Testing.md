@@ -7,12 +7,14 @@
 Puisque notre frontend est développé avec le framework Vuejs, il recommande l'utilisation du module bundler Vitejs. Nous nous sommes conformés à cette recommandation, de plus, il nous fournit un autre cadre pour l'exécution de tests appelé Vitest. C'est ce que nous avons utilisé pour nos tests unitaires, de composant et E2E. [ref](https://vuejs.org/guide/scaling-up/testing.html#recommendation)
 
 Les fichiers qui ont été testé:
-- page pour le choix d'activité
+- Page pour le choix d'activité
   1. [Activité test](https://github.com/Rachiid007/TaalToolBox/tree/main/WEB/src/components/__tests__/activities)
 
-- page pour "DragAndLearn"
-
-- page pour "FlashCard"
+- Page pour "DragAndLearn"
+  1. [ButtonValidation](https://github.com/Rachiid007/TaalToolBox/blob/main/WEB/src/components/__tests__/card/ButtonValidation.spec.ts)
+  2. [MainCard](https://github.com/Rachiid007/TaalToolBox/blob/main/WEB/src/components/__tests__/card/MainCard.spec.ts)
+  3. [RemainingCard](https://github.com/Rachiid007/TaalToolBox/blob/main/WEB/src/components/__tests__/card/RemainingCard.spec.ts)
+- Page pour "FlashCard"
 
 ### Backend
 
