@@ -29,10 +29,10 @@ En tant que professeur, je souhaite pouvoir filtrer mes classes par année afin 
 
 ## Daily scrum meeting (Brice):
 
-Dimanche 21/11 - 18h: Répartition des tâches pour la fin du projet 
+Dimanche 21/11 - 18h: Mise au point pour la fin du projet 
 Tous les membres du groupe présents
 
-Pas de problèmes en particulier, 
+Pas de problèmes en particulier, discutions sur l'intégration du projet de TDS et sur la pipeline CI/CD
 
 ## Sprint Review (Aymar):
 - 7 membres du groupe présent
