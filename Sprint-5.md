@@ -8,6 +8,7 @@
 - Créateur - Donner les informations sur le nouveau niveau
 - Créateur: choisir l'emplacement de l'activité sur la carte
 - Eleve - Commencez par l'activité principale
+- # 67
 ## Daily scrum meeting (Patson):
 
 ## Sprint Review (Brice):
