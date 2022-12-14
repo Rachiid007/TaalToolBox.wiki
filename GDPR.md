@@ -20,4 +20,24 @@ L’objectif du RGPD est d’être le nouveau texte de référence dans l’Unio
 
 [Explication de ce qui a été mis en place pour respecter le cadre légal dans le cadre de ce projet] 
 
-Dans notre projet, Nous disposons de nombreuses données sensibles appartenant soit aux professeurs, soit au etudiants...
+pour maintenir la mise en conformité avec les règles de protection des données dans notre site. nous allons procéder en plusieurs étapes:<br/>
+
+1-mise en place d'un registre de traitement de données<br/>
+Dans notre registre, on créera une fiche pour chaque activité recensée, en précisant :
+
+Les catégories de données utilisées (exemple pour la l'inscription : nom, prénom, date de naissance etc) ;<br/>
+Qui a accès aux données (exemple : l'administrateur ici) ;<br/>
+La durée de conservation de ces données (durée durant laquelle les données sont utiles d’un point de vue opérationnel, et durée de conservation en archive).<br/>
+
+2-Faire le tri dans des données<br/>
+Pour chaque fiche de registre créée, nous vérifirons :<br/>
+que seules les personnes habilitées ont accès aux données dont elles ont besoin ;<br/>
+que les données ne seront pas conserver au-delà de ce qui est nécessaire.<br/>
+
+3-respecter les droits des personnes <br/>
+Informant les utilisateurs du site sur la finalité des données collectées. l'idée ici c'est donc de créer une page contenant la politique de traitement de données afin que tout le monde puisse consulter<br/>
+en respectant les volontés des utilisateurs (donner la possibilité a un élève de demander la suppression de ses données en cas de désinscription  )<br/>
+
+4-Securiser nos données<br/>
+Etant donné que le site disposera d'un espace utilisateur, on devra donc définir une politique de mots de passe robuste <br/>
+on s'assurera également d'utiliser HTTPS afin de sécuriser les échangés de données au travers le réseaux <br/>
