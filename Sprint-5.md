@@ -3,7 +3,8 @@
 ## Sprint planning meeting (Aymar):
 
 ### US choisies
-- Administrateur - rajouter des classes via un formulaire * #67
+- Administrateur - rajouter des classes via un formulaire
+- * #67
 - Créateur - Donner les informations sur le nouveau niveau
 - Créateur: choisir l'emplacement de l'activité sur la carte
 - Eleve - Commencez par l'activité principale
