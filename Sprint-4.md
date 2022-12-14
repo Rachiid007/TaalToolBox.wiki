@@ -29,7 +29,7 @@ En tant que professeur, je souhaite pouvoir filtrer mes classes par année afin 
 
 ## Daily scrum meeting (Brice):
 
-Dimanche 11/12 - 10h: Répartition des tâches pour la fin du projet 
+Dimanche 21/11 - 18h: Répartition des tâches pour la fin du projet 
 Tous les membres du groupe présents
 
 ## Sprint Review (Aymar):
