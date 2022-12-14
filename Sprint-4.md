@@ -2,6 +2,8 @@
 
 ## Sprint planning meeting (Patson):
 
+### US choisies
+
 En tant que professeur, je veux consulter l’état d'avancement dans apprentissages des élèves afin de visualiser leur progression [#66](https://github.com/Rachiid007/TaalToolBox/issues/66).  Complexité: 3/5
 
 En tant que créateur je souhaite entrer l'adresse pour créer une nouvelle activité sur la map [#115](https://github.com/Rachiid007/TaalToolBox/issues/115). Complexité: 4/5
@@ -25,11 +27,10 @@ En tant que professeur je souhaite rajouter des élèves via un formulaire ou un
 En tant que professeur, je souhaite pouvoir filtrer mes classes par année afin d'avoir un accès directe à mes différentes classes.
 [#60](https://github.com/Rachiid007/TaalToolBox/issues/60). Complexité: 3/5
 
-
-
-### US choisies
-
 ## Daily scrum meeting (Brice):
+
+Dimanche 11/12 - 10h: Répartition des tâches pour la fin du projet 
+Tous les membres du groupe présents
 
 ## Sprint Review (Aymar):
 - 7 membres du groupe présent
