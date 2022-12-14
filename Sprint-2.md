@@ -26,6 +26,7 @@ Nous nous réunissons chaque week-end à partir de 10h (soit le samedi, soit le 
 Nous commençons toujours par un tour de table avec les avancements du travail de chacun et si il y a des difficultés rencontrés.
 
 Réunion du samedi 8 octobre 2022 (de 10h à 11h)
+
 En présence des 7 membres du groupes.
 
 - choix des US
