@@ -32,6 +32,8 @@ En tant que professeur, je souhaite pouvoir filtrer mes classes par année afin 
 Dimanche 21/11 - 18h: Répartition des tâches pour la fin du projet 
 Tous les membres du groupe présents
 
+Pas de problèmes en particulier, 
+
 ## Sprint Review (Aymar):
 - 7 membres du groupe présent
 - Date : Jeudi 1/12/2022
