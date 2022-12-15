@@ -4,7 +4,7 @@
 
 ### US choisies
 
-En tant que professeur, je veux consulter l’état d'avancement dans apprentissages des élèves afin de visualiser leur progression [#66](https://github.com/Rachiid007/TaalToolBox/issues/66).  Complexité: 3/5
+En tant que professeur, je veux consulter l’état d'avancement dans apprentissages des élèves afin de visualiser leur progression [#66](https://github.com/Rachiid007/TaalToolBox/issues/66). Complexité: 3/5
 
 En tant que créateur je souhaite entrer l'adresse pour créer une nouvelle activité sur la map [#115](https://github.com/Rachiid007/TaalToolBox/issues/115). Complexité: 4/5
 
@@ -22,21 +22,24 @@ En tant qu'administrateur je souhaite rajouter des utilisateurs avec un role via
 
 En tant qu'administrateur je souhaite rajouter des classes via un formulaire [#135](https://github.com/Rachiid007/TaalToolBox/issues/135). Complexité: 3/5
 
-En tant que professeur je souhaite rajouter des élèves via un formulaire ou un excel afin d'inscrire des élèves dans leurs classes  [#45](https://github.com/Rachiid007/TaalToolBox/issues/45). Complexité: 3/5
+En tant que professeur je souhaite rajouter des élèves via un formulaire ou un excel afin d'inscrire des élèves dans leurs classes [#45](https://github.com/Rachiid007/TaalToolBox/issues/45). Complexité: 3/5
 
 En tant que professeur, je souhaite pouvoir filtrer mes classes par année afin d'avoir un accès directe à mes différentes classes.
 [#60](https://github.com/Rachiid007/TaalToolBox/issues/60). Complexité: 3/5
 
 ## Daily scrum meeting (Brice):
 
-Dimanche 21/11 - 18h: Mise au point pour la fin du projet 
+Dimanche 21/11 - 18h: Mise au point pour la fin du projet
 Tous les membres du groupe présents
 
-Pas de problèmes en particulier, 
+Pas de problèmes en particulier,
+
 - Discutions sur l'intégration du projet de Traitement de signal et sur la pipeline CI/CD
 
-- Répartitions des Users Stories pour le sprint 
+- Répartitions des Users Stories pour le sprint
+
 ## Sprint Review (Aymar):
+
 - 7 membres du groupe présent
 - Date : Jeudi 1/12/2022
 
@@ -53,7 +56,7 @@ A la fin de notre présentation, le client était satisfait du travail réalisé
 
 ## Sprint Retrospective (Ikram):
 
-1/12/22 
+1/12/22
 
 En présence de tous les membres de l’équipe.
 
@@ -61,20 +64,23 @@ Dernière ligne droite avant la fin du projet, il nous reste beaucoup de tâches
 
 Points positifs :
 
-•	Feedback positif et encourageant du client.
+• Feedback positif et encourageant du client.
 
-•	De façon général tout le groupe est investi dans le projet.  
+• De façon général tout le groupe est investi dans le projet.
 
-Points négatifs : 
+Points négatifs :
+• Ne pas faire des commits trop petit et non pertinent
+• Ne pas push sur le main sans que le code n'est pas été reviewé et testé par un autre membre du groupe.
+• Utiliser ´git rebase´ au lieu de ´git merge´ pour éviter les conflits.
 
-•	Le travail de membres du groupe a été supprimé du GitHub.
+• Le travail de membres du groupe a été supprimé de la branche main GitHub.
 
-•	Nos branches ont été cassés suite à un force push dans notre main, nous avons dû les rebase sur la nouvelle branche main.
+• Nos branches ont été cassés suite à un force push dans notre main, nous avons dû les rebase sur la nouvelle branche main.
 
 Amélioration à prévoir :
 
-•	Ne pas modifier une branche d’un autre membre du groupe sans son accord préalable.
+• Ne pas modifier une branche d’un autre membre du groupe sans son accord préalable.
 
-•	Ne jamais faire de force push sur le main!
+• Ne jamais faire de force push sur le main!
 
 Merci à monsieur Castiaux de nous avoir aidé à résoudre ces problèmes.
