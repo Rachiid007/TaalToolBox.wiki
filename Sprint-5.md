@@ -42,6 +42,3 @@ Durée de la réunion : 2h
 
 **NB :** On a pu faire qu'une seule réunion à cause de l'échéance du projet de traitement de signal qui a nécessité un arrêt temporaire du projet durant quelques jours.
 
-## Sprint Review (Brice):
-
-## Sprint Retrospective (Louis):

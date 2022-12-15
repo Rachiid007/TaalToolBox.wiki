@@ -54,7 +54,7 @@ Nous avons fait une démonstration au client sur toutes les fonctionnalités qu'
 Chaque membre du groupe était présent et a eu l'opportunité de présenter au client son travail qu'il avait effectué lors du sprint .<br><br>
 A la fin de notre présentation, le client était satisfait du travail réalisé .
 
-## Sprint Retrospective (Ikram):
+## Sprint Retrospective (Ikram et Rachid):
 
 1/12/22
 
