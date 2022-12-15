@@ -69,8 +69,11 @@ Points positifs :
 • De façon général tout le groupe est investi dans le projet.
 
 Points négatifs :
+
 • Ne pas faire des commits trop petit et non pertinent
+
 • Ne pas push sur le main sans que le code n'est pas été reviewé et testé par un autre membre du groupe.
+
 • Utiliser ´git rebase´ au lieu de ´git merge´ pour éviter les conflits.
 
 • Le travail de membres du groupe a été supprimé de la branche main GitHub.
