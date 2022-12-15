@@ -19,7 +19,7 @@ Date : Jeudi 8/12/2022<br>
 - Professeur - Consulter l'état d'avancement des apprentissages des élèves [#66](https://github.com/Rachiid007/TaalToolBox/issues/66)
   complexité : 3/5
 - [TypeScript errors in the frontend #143](https://github.com/Rachiid007/TaalToolBox/issues/143)
-- [Backend tests fail!#144](https://github.com/Rachiid007/TaalToolBox/issues/144)
+- Backend tests fail! [#144](https://github.com/Rachiid007/TaalToolBox/issues/144)
 - Mise en place VPS
 - Pipeline CI/CD
 
