@@ -54,7 +54,7 @@ Nous avons fait une démonstration au client sur toutes les fonctionnalités qu'
 Chaque membre du groupe était présent et a eu l'opportunité de présenter au client son travail qu'il avait effectué lors du sprint .<br><br>
 A la fin de notre présentation, le client était satisfait du travail réalisé .
 
-## Sprint Retrospective (Ikram et Rachid):
+## Sprint Retrospective (Ikram):
 
 1/12/22
 
@@ -62,23 +62,17 @@ En présence de tous les membres de l’équipe.
 
 Dernière ligne droite avant la fin du projet, il nous reste beaucoup de tâches/US à clôturer.
 
-Points positifs :
+**Points positifs :**
 
 • Feedback positif et encourageant du client.
 
 • De façon général tout le groupe est investi dans le projet.
 
-Points négatifs :
-
-• Ne pas faire des commits trop petit et non pertinent
-
-• Ne pas push sur le main sans que le code n'est pas été reviewé et testé par un autre membre du groupe.
-
-• Utiliser ´git rebase´ au lieu de ´git merge´ pour éviter les conflits.
+**Points négatifs :** 
 
 • Le travail de membres du groupe a été supprimé de la branche main GitHub.
 
-• Nos branches ont été cassés suite à un force push dans notre main, nous avons dû les rebase sur la nouvelle branche main.
+• Nos branches ont été cassés suite à un force push dans notre main, nous avons dû les rebases sur la nouvelle branche main.
 
 Amélioration à prévoir :
 
@@ -87,3 +81,20 @@ Amélioration à prévoir :
 • Ne jamais faire de force push sur le main!
 
 Merci à monsieur Castiaux de nous avoir aidé à résoudre ces problèmes.
+
+
+
+
+
+***
+
+
+****Review Rachid: ****
+
+• Utiliser ´git rebase´ au lieu de ´git merge´ pour éviter les conflits.
+
+• Ne pas faire des commits trop petit et non pertinent
+
+• Ne pas push sur le main sans que le code n'est pas été reviewé et testé par un autre membre du groupe.
+
+
