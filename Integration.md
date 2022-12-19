@@ -11,6 +11,7 @@ En parallèle de l'application web, nous souhaitons créer une application mobil
 ## 3 Anthropologie et Déontologie & RSE
 
 Notre projet répond à la l'[objectif n°4 des ODD](https://www.un.org/sustainabledevelopment/fr/education/) : Assurer l’accès de tous à une éducation de qualité, sur un pied d’égalité, et promouvoir les possibilités d’apprentissage tout au long de la vie.
+Nous avons également essayer d'appliquer quelques limitations pour se conformer au principe d'économie circulaire. Par exemple nous avons limité la taille maximal des images pouvant être déposées sur notre site.
 
 ## 4 Administration système
 
@@ -20,4 +21,8 @@ Nous allons donc en louer un chez OVH ainsi le nom de domaine `taaltoolbox.be`. 
 ## 5 Sécurité des réseaux
 
 Notre application sera hébergée sur un VPS. Nous avons donc besoin de sécuriser celui-ci. Nous avons donc voulus appliquer les bonnes pratiques de sécurité pour éviter les attaques de type DDOS, XSS, SQLi, etc.
-Tous d'abord nous avons mis en place un firewall avec UFW. Nous avons ensuite mis en place un certificat SSL pour sécuriser les échanges entre le client et le serveur. Nous avons également mis en place un proxyWeb qui permet de sécuriser les échanges entre le client et le serveur. Enfin, nous avons mis en place un système de fail2ban qui permet de bloquer les attaques de type brute force. Nous avons également mis en place un système de log qui permet de garder une trace de toutes les actions effectuées sur le serveur.
+Tous d'abord nous avons mis en place un firewall avec UFW. Nous avons ensuite mis en place un certificat SSL pour sécuriser les échanges entre le client et le serveur. Nous avons également mis en place un proxy Web qui permet de sécuriser les échanges entre le client et le serveur. Enfin, nous avons mis en place un système de fail2ban qui permet de bloquer les attaques de type brute force. Nous avons également mis en place un système de log qui permet de garder une trace de toutes les actions effectuées sur le serveur.
+
+## 6. Traitement de signal
+
+Nous avons décidé d'intégrer le projet de traitement de signal à l'application. Le but est ici d'informer l'élève de la qualité de sa prononciation. Ainsi l'élève aura accès à un nouveau mode de jeu nommé "Verbalize" et donc à une nouvelle page dans l'application. Nous avons mis en place un backend en Django pour pouvoir exécuter notre code python réalisés dans le cours de traitement de signal.
