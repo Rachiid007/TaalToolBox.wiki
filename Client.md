@@ -9,7 +9,7 @@ Les élèves de l’enseignement qualifiant afin de renforcer l’apprentissage 
 
 ## C. Liste des réunions avec le client
 
-**Première réunion : 22/09/2022**
+**Première réunion : 22/09/2022**, en présence de tous les membres de l'équipe
 
  Suite à un premier contact avec Mr Delannoy via teams, le jeudi 22 septembre 2022 de 10h30 à 11h25 (55min), 
  nous avons pu clarifier les fonctionnalités de l'application et définir les priorités d'implémentation. 
