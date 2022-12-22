@@ -16,11 +16,15 @@ Screenshots et/ou photos qui représentent bien l'application. (min 5, max 15)
 
 
 - Map:
+![image](https://user-images.githubusercontent.com/71372488/209085018-64ff10a9-c900-48dc-8124-4f2f7018adb8.png)
+
 
 - Types d'activité
 ![image](https://user-images.githubusercontent.com/71372488/209083369-1b043255-251d-4924-92b0-d754703b3438.png)
 
 - DragAndLearn activité:
+![image](https://user-images.githubusercontent.com/71372488/209085384-6b3aca00-660e-4eab-9dbf-c58d86ba5a5d.png)
 
 
 - FlashCard activitité:
+![image](https://user-images.githubusercontent.com/71372488/209085248-08c6ea66-84cc-4ad8-a012-06d935c013ff.png)
