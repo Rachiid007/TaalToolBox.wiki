@@ -22,7 +22,6 @@ Il sera testé dans un premier temps par les établissements suivants:
 - L’Institut Saint-Joseph (ISJ), Rue Félix Hap 14, 1040 Bruxelles ;
 - L’Institut Don Bosco (IDB), Av. du Val d'Or 90, 1150 Woluwe-Saint-Pierre ;
 - L’Institut Cardinal Mercier (ICM), Rue Portaels 81, 1030 Schaerbeek ;
-- C.E.S.E. Ernest Richard, Pl. Saint-Pierre 5, 1040 Etterbeek.
 
 Nous avons développé une application responsive, ce qui permet aux élèves d'accéder à notre application à partir de différents appareils (GSM, tablette, PC) sans besoin d'équipement spécifique.
 
