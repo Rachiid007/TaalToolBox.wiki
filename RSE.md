@@ -36,7 +36,7 @@ objectif 4 : assurer l’accès de tous à une éducation de qualité, sur un pi
 objectif 13 : prendre d’urgence des mesures pour lutter contre les changements climatiques et leurs répercussions
 
 
-2. Inscrire votre projet dans une démarche RSE
+# 2. Inscrire votre projet dans une démarche RSE
 
 ## ODD
 
