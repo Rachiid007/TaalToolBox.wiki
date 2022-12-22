@@ -2,6 +2,9 @@
 
 ### Expliquer comment votre projet est construit (ajouter des points si utile).
 
+![architecture-taaltoolboxApp](https://user-images.githubusercontent.com/91373823/209206946-0117c9c2-03a0-4ae8-8512-83e4c127ffe4.png)
+
+
 ### Structure de fichiers
 ```
 TaalToolBox-App
