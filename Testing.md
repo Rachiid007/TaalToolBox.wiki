@@ -49,7 +49,14 @@ Nous avons décidé de tester uniquement les contrôleurs et pas les services ca
 ![image](https://user-images.githubusercontent.com/71372488/207714030-7656488e-3f93-434b-b0d9-6c9643a6a0c8.png)
  
 ### Tests End 2 End
-Pour les tests End2End, on a utilisé "Jest" pour intégrer les tests sur tout le service du Back-end et la base de donnée
+
+En frontend, nous avons utilisés Cypress.
+Voiçi un résultat avec des tests qui passe ! Pour plus d'infos aller y à l'onglet [GitHub Action](https://github.com/Rachiid007/TaalToolBox/actions)
+![image](https://user-images.githubusercontent.com/91373823/209223117-df4c12db-0983-44ce-a8f0-1d2910b24878.png) !
+
+
+
+Pour les tests End2End, on a utilisé "Jest" pour intégrer les tests sur tout le service du Back-end et la base de donnée.
 
 #### Tests pour le service BACKEND et DB:
 - [app.e2e-spec.ts](https://github.com/Rachiid007/TaalToolBox/blob/main/BACKEND/test/app.e2e-spec.ts)
