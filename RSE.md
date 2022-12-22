@@ -37,18 +37,34 @@ objectif 13 : prendre d’urgence des mesures pour lutter contre les changements
 
 
 2. Inscrire votre projet dans une démarche RSE
--Expliquez en quoi votre projet répond à au moins un des ODD (cfr Dossier sur Moodle)
--Expliquez comment votre projet s’inscrit dans l’économie circulaire et est cohérent par rapport à au moins une des boucles de l’économie circulaire (cfr les « R » de l’économie circulaire Power point sur Moodle)
--Expliquez en quoi votre projet s'inscrit dans une démarche RSE : 
-soit au niveau de sa conception (eco-socio-conception & cycle de vie Cradle2Cradle)
-soit au niveau de sa fonctionnalité
--Intégrer la logique du Green-IT dans votre projet
--Intégrer la logique de l'accessibilité numérique dans votre projet
 
-Touche Tab fonctionnelle, 
-Ergonomie de l'application,
-Palette de couleur soft et adapté au daltonisme.  
+## ODD
+
+Notre projet répond aux objectifs de développement durable suivants:
+
+- ODD 4: Education de qualité. En effet, il permet aux élèves d'apprendre les langues de manière ludique. Ainsi, cela facilitera leurs éducations car ils découvriront une nouvelle manière de se former. Nous pensons également que le système de progression incitera l'élève à s'investir dans les jeux.
+
+- ODD 13: Mesures relatives à la lutte contre les changements climatiques. En effet, nous avons développer notre projet avec l'objectif d'avoir l'empreinte carbone la plus faible possible. Par exemple, nous avons réduit la taille des images aux minimum. 
+
+## Economie circulaire
+
+Notre application a été pensé afin de ne pas gaspiller de ressources inutilement. Par exemple, nous n'allons pas envoyer de mail aux utilisateurs si ils ne sont pas obligatoires, contrairement à certains site web qui, eux, en envoient pour de la publicité, par exemple. Nous considérons donc que notre projet est cohérant par rapport au R de Refuser de l'économie circulaire. 
+
+## En quoi nôtre projet s'investit dans une démarche RSE ?
+
+- D'un point de vue social, notre projet a été développé dans le but de fournir un accès à une éducation de qualité. L'objectif premier est de permettre aux élève un apprentissage des langues de manière ludique. Cela pourrait permettre d'augmenter le taux de réussite chez ceux-ci et de réduire les difficultés que peuvent avoir certains. Nôtre projet n'a donc un impact positif sur la société puisqu'il garantit une éducation de qualité.
 
 
 
-Réflexions, analyses et actions dans le cadre du cours de Mme Hecquet.
+## Green-IT
+
+Nous savons que l'IT a un énorme impact sur l'environnement. En effet, le numérique est responsable de 4% des émissions de gaz à effet de serre. Notre projet n'a pas comme objectif premier de réduire cet impact, mais nous avons mis en place un maximum de mesure possible afin d'avoir un impact minime sur l'environnement. Notre site obtient un score de 99/100 sur le site www.ecoindex.fr, ce qui est très bon signe ! Nous avons réduis le nombre de requêtes au minimum, fait en sorte d'avoir un code 'léger' et d'éviter toute redondance afin d'y parvenir.  
+
+## Accessibilité numérique
+
+- Touche Tab fonctionnelle: nous savons que les personnes ayant un handicap de motricité ne peuvent pas utiliser de souris. C'est pourquoi nous permettons d'utiliser l'application fonctionnelle au clavier grâce à la touche TAB. 
+- Ergonomie de l'application: Nous avons fait en sorte que l'application soit la plus simple d'utilisation pour l'utilisateur non initié. Nous avons mit en place, par exemple, un tuto d'utilisation du site.
+- Palette de couleur soft et adapté au daltonisme: Nous avons fait en sorte d'avoir toujours avoir un contraste suffisant et de ne pas utiliser trop de couleurs sur un même page afin que notre site reste visible par les daltoniens. Les descriptions des graphiques sont également adaptés afin de rester lisible même sans les couleurs. 
+
+
+
