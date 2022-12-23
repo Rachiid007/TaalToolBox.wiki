@@ -57,7 +57,9 @@ Notre application a été pensé afin de ne pas gaspiller de ressources inutilem
 
 ## Green-IT
 
-Nous savons que l'IT a un énorme impact sur l'environnement. En effet, le numérique est responsable de 4% des émissions de gaz à effet de serre. Notre projet n'a pas comme objectif premier de réduire cet impact, mais nous avons mis en place un maximum de mesure possible afin d'avoir un impact minime sur l'environnement. Notre site obtient un score de 99/100 sur le site www.ecoindex.fr, ce qui est très bon signe ! Nous avons réduis le nombre de requêtes au minimum, fait en sorte d'avoir un code 'léger' et d'éviter toute redondance afin d'y parvenir.  
+Nous savons que l'IT a un énorme impact sur l'environnement. En effet, le numérique est responsable de 4% des émissions de gaz à effet de serre. Notre projet n'a pas comme objectif premier de réduire cet impact, mais nous avons mis en place un maximum de mesure possible afin d'avoir un impact minime sur l'environnement.
+Notre site obtient un score de 99/100 sur le site www.ecoindex.fr, ce qui est très bon signe ! Nous avons réduis le nombre de requêtes au minimum, fait en sorte d'avoir un code 'léger' et d'éviter toute redondance afin d'y parvenir.  
+Nous avons par également mis une restriction sur la taille des images fournies par les utilisateurs pour économiser de la bande passante.
 
 ## Accessibilité numérique
 
