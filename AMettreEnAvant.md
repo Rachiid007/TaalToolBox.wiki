@@ -24,3 +24,7 @@ On ne s'attendait pas à le finir à temps, mais il est là et nous en sommes he
 ## Mise en place de la pipeline CI/CD
 
 Nous avons également réussis à mettre en place une pipeline CI/CD qui nous permet d'automatiser un grand nombre de choses dans ce projet. Cela nous à notemment donné une sécurité en plus pour la production et nous a rendu la vie plus simple pour effectuer toute un série de tâches (testing frontend, backend, build, etc.).
+
+## Sécurité
+
+Reverse-proxy 
